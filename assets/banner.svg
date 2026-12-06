@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#06122b"/><stop offset="1" stop-color="#0b2a5b"/>
+    </linearGradient>
+    <radialGradient id="glowA" cx="0.2" cy="0.3" r="0.5">
+      <stop offset="0" stop-color="#f58220" stop-opacity="0.55"/><stop offset="1" stop-color="#f58220" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowB" cx="0.85" cy="0.75" r="0.5">
+      <stop offset="0" stop-color="#2bb673" stop-opacity="0.5"/><stop offset="1" stop-color="#2bb673" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.16"/><stop offset="1" stop-color="#ffffff" stop-opacity="0.05"/>
+    </linearGradient>
+    <style>
+      .t{font-family:'Segoe UI',Helvetica,Arial,sans-serif;fill:#fff}
+      .pulse{animation:p 6s ease-in-out infinite}
+      .pulse2{animation:p 6s ease-in-out infinite 3s}
+      @keyframes p{0%,100%{opacity:.55}50%{opacity:1}}
+      .flow{stroke-dasharray:6 10;animation:f 2.5s linear infinite}
+      @keyframes f{to{stroke-dashoffset:-32}}
+    </style>
+  </defs>
+  <rect width="1200" height="300" fill="url(#bg)"/>
+  <rect width="1200" height="300" fill="url(#glowA)" class="pulse"/>
+  <rect width="1200" height="300" fill="url(#glowB)" class="pulse2"/>
+  <g stroke="#9fc3ff" stroke-opacity="0.35" stroke-width="2" fill="none" class="flow">
+    <path d="M820 70 C 900 70, 920 150, 1000 150 S 1100 230, 1170 230"/>
+    <path d="M820 230 C 900 230, 920 150, 1000 150 S 1100 70, 1170 70"/>
+  </g>
+  <g fill="#ffffff" fill-opacity="0.9">
+    <circle cx="820" cy="70" r="7"/><circle cx="820" cy="230" r="7"/><circle cx="1000" cy="150" r="10"/>
+    <circle cx="1170" cy="70" r="7"/><circle cx="1170" cy="230" r="7"/>
+  </g>
+  <rect x="40" y="40" width="720" height="220" rx="24" fill="url(#glass)" stroke="#ffffff" stroke-opacity="0.25"/>
+  <text x="80" y="125" class="t" font-size="52" font-weight="700">Aarish Bhesania</text>
+  <text x="80" y="175" class="t" font-size="24" fill-opacity="0.85">Rust  |  Go  |  Open source</text>
+  <rect x="80" y="200" width="120" height="6" rx="3" fill="#f58220"/>
+  <rect x="210" y="200" width="60" height="6" rx="3" fill="#2bb673"/>
+</svg>
