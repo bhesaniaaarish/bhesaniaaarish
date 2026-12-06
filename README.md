@@ -42,4 +42,5 @@ Want something fixed, built or reviewed? Ping me.
 
 <p>
   <a href="https://github.com/bhesaniaaarish/bhesaniaaarish/issues/new?title=Work+request"><img src="https://img.shields.io/badge/Ping%20me-open%20a%20request-f58220?style=for-the-badge" alt="Ping me"/></a>
+  <a href="https://www.linkedin.com/in/aarishbhesania"><img src="https://img.shields.io/badge/LinkedIn-aarishbhesania-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
 </p>
