@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Segoe+UI&weight=600&size=22&pause=1200&color=F58220&center=true&vCenter=true&width=700&lines=AI+skills+and+agent+harnesses;Payments+engineering;Open+source+in+Rust+and+Go" alt="Typing banner"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Segoe+UI&weight=600&size=22&pause=1200&color=F58220&center=true&vCenter=true&width=700&lines=AI+skills+and+agent+harnesses;Payments+engineering;Glass+design+skills+for+AI+agents" alt="Typing banner"/>
 </p>
 
 ## About
@@ -13,9 +13,20 @@ I build AI skills, agent harnesses and payments systems.
 - **AI skills:** reusable skills that let AI agents do real work end to end, with checks at every step
 - **Agent harnesses:** the tooling around an agent: planning, testing, review and safe delivery
 - **Payments:** payment rails, settlement and the systems that move money correctly
-- **Open source:** fixes in Rust and Go, each with tests that prove the bug and benchmarks for every claim
+- **Open source:** skills and fixes that anyone can install, each tested and proven
 
 ## Open source
+
+### Opaline: glass design skills for AI agents
+
+<a href="https://github.com/bhesaniaaarish/glass-design-skills"><img src="https://img.shields.io/github/stars/bhesaniaaarish/glass-design-skills?style=for-the-badge&color=f58220&label=stars" alt="Stars"/></a>
+<a href="https://github.com/bhesaniaaarish/glass-design-skills/fork"><img src="https://img.shields.io/github/forks/bhesaniaaarish/glass-design-skills?style=for-the-badge&color=2bb673&label=forks" alt="Forks"/></a>
+<img src="https://img.shields.io/badge/license-MIT-0b2a5b?style=for-the-badge" alt="MIT"/>
+
+16 glass themes, editable PowerPoint decks, Word documents, posters and diagrams, as skills any AI agent can use.
+**[Get the skills](https://github.com/bhesaniaaarish/glass-design-skills)**
+
+### Contributions
 
 | Project | Contribution | Status |
 |---|---|---|
@@ -23,17 +34,10 @@ I build AI skills, agent harnesses and payments systems.
 | [rust-anything](https://github.com/erkamyaman/rust-anything) | [Edge cases in number and text handling (#1678)](https://github.com/erkamyaman/rust-anything/pull/1678) | ![Merged](https://img.shields.io/badge/merged-8957e5?style=flat-square) |
 | [Drunix](https://github.com/npci/drunix) | [Commit each block in one SQL transaction; batch multi-key reads (#23)](https://github.com/npci/drunix/pull/23) | ![In review](https://img.shields.io/badge/in%20review-f58220?style=flat-square) |
 
-## Tools
-
-<p>
-  <img src="https://skillicons.dev/icons?i=rust,go,java,python,postgres,redis,kubernetes,docker,git,linux&theme=dark" alt="Tools"/>
-</p>
-
 ## Activity
 
 <p>
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=bhesaniaaarish&show_icons=true&hide_border=true&bg_color=06122b&title_color=f58220&icon_color=2bb673&text_color=ffffff" alt="GitHub stats"/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=bhesaniaaarish&layout=compact&hide_border=true&bg_color=06122b&title_color=f58220&text_color=ffffff" alt="Top languages"/>
 </p>
 
 ## Work with me
