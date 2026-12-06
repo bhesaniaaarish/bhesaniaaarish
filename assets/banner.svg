@@ -34,7 +34,7 @@
   </g>
   <rect x="40" y="40" width="720" height="220" rx="24" fill="url(#glass)" stroke="#ffffff" stroke-opacity="0.25"/>
   <text x="80" y="125" class="t" font-size="52" font-weight="700">Aarish Bhesania</text>
-  <text x="80" y="175" class="t" font-size="24" fill-opacity="0.85">Rust  |  Go  |  Open source</text>
+  <text x="80" y="175" class="t" font-size="24" fill-opacity="0.85">AI skills  |  Payments  |  Open source</text>
   <rect x="80" y="200" width="120" height="6" rx="3" fill="#f58220"/>
   <rect x="210" y="200" width="60" height="6" rx="3" fill="#2bb673"/>
 </svg>
