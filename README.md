@@ -33,6 +33,7 @@ I build AI skills, agent harnesses and payments systems.
 | [rust-anything](https://github.com/erkamyaman/rust-anything) | [Bridge Java `BigDecimal` methods as String seams (#1677)](https://github.com/erkamyaman/rust-anything/pull/1677) | ![Merged](https://img.shields.io/badge/merged-8957e5?style=flat-square) |
 | [rust-anything](https://github.com/erkamyaman/rust-anything) | [Edge cases in number and text handling (#1678)](https://github.com/erkamyaman/rust-anything/pull/1678) | ![Merged](https://img.shields.io/badge/merged-8957e5?style=flat-square) |
 | [Drunix](https://github.com/npci/drunix) | [Commit each block in one SQL transaction; batch multi-key reads (#23)](https://github.com/npci/drunix/pull/23) | ![In review](https://img.shields.io/badge/in%20review-f58220?style=flat-square) |
+| [Drunix](https://github.com/npci/drunix) | [Run the state database tests against PostgreSQL in CI (#24)](https://github.com/npci/drunix/pull/24) | ![In review](https://img.shields.io/badge/in%20review-f58220?style=flat-square) |
 
 ## Activity
 
