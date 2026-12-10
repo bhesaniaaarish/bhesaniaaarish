@@ -28,7 +28,7 @@ I build AI skills, agent harnesses and payments systems.
 
 ### Contributions
 
-December 2026: 14 pull requests to 6 open-source projects, including Juspay Hyperswitch, NPCI Drunix and dateutil. The Stripe idempotency fix drew a positive review from a Juspay engineer.
+December 2026: 15 pull requests to 6 open-source projects, including Juspay Hyperswitch, NPCI Drunix and dateutil. The Stripe idempotency fix drew a positive review from a Juspay engineer.
 
 | Project | Contribution | Status |
 |---|---|---|
@@ -43,6 +43,7 @@ December 2026: 14 pull requests to 6 open-source projects, including Juspay Hype
 | [rust-anything](https://github.com/erkamyaman/rust-anything) | [Skip comments inside parameter lists in four languages (#2091)](https://github.com/erkamyaman/rust-anything/pull/2091) | ![In review](https://img.shields.io/badge/in%20review-f58220?style=flat-square) |
 | [rust-anything](https://github.com/erkamyaman/rust-anything) | [Python `Literal` and `Annotated` type hints (#2092)](https://github.com/erkamyaman/rust-anything/pull/2092) | ![In review](https://img.shields.io/badge/in%20review-f58220?style=flat-square) |
 | [rust-anything](https://github.com/erkamyaman/rust-anything) | [Shadow mode: say what is printed and what is journaled (#2094)](https://github.com/erkamyaman/rust-anything/pull/2094) | ![In review](https://img.shields.io/badge/in%20review-f58220?style=flat-square) |
+| [rust-anything](https://github.com/erkamyaman/rust-anything) | [Read NaN and Infinity as numbers in `diff` (#2104)](https://github.com/erkamyaman/rust-anything/pull/2104) | ![In review](https://img.shields.io/badge/in%20review-f58220?style=flat-square) |
 
 ## Activity
 
