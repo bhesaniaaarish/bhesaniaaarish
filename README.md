@@ -28,12 +28,22 @@ I build AI skills, agent harnesses and payments systems.
 
 ### Contributions
 
+December 2026: 14 pull requests to 6 open-source projects, including Juspay Hyperswitch, NPCI Drunix and dateutil. The Stripe idempotency fix drew a positive review from a Juspay engineer.
+
 | Project | Contribution | Status |
 |---|---|---|
-| [rust-anything](https://github.com/erkamyaman/rust-anything) | [Bridge Java `BigDecimal` methods as String seams (#1677)](https://github.com/erkamyaman/rust-anything/pull/1677) | ![Merged](https://img.shields.io/badge/merged-8957e5?style=flat-square) |
-| [rust-anything](https://github.com/erkamyaman/rust-anything) | [Edge cases in number and text handling (#1678)](https://github.com/erkamyaman/rust-anything/pull/1678) | ![Merged](https://img.shields.io/badge/merged-8957e5?style=flat-square) |
+| [Hyperswitch](https://github.com/juspay/hyperswitch) | [Stripe: send an Idempotency-Key on every state-changing request (#15580)](https://github.com/juspay/hyperswitch/pull/15580) | ![In review](https://img.shields.io/badge/in%20review-f58220?style=flat-square) |
+| [Hyperswitch Prism](https://github.com/juspay/hyperswitch-prism) | [PhonePe: verify the callback checksum over the response and salt key (#3028)](https://github.com/juspay/hyperswitch-prism/pull/3028) | ![In review](https://img.shields.io/badge/in%20review-f58220?style=flat-square) |
 | [Drunix](https://github.com/npci/drunix) | [Commit each block in one SQL transaction; batch multi-key reads (#23)](https://github.com/npci/drunix/pull/23) | ![In review](https://img.shields.io/badge/in%20review-f58220?style=flat-square) |
 | [Drunix](https://github.com/npci/drunix) | [Run the state database tests against PostgreSQL in CI (#24)](https://github.com/npci/drunix/pull/24) | ![In review](https://img.shields.io/badge/in%20review-f58220?style=flat-square) |
+| [dateutil](https://github.com/dateutil/dateutil) | [Reject ISO week 53 in years that have only 52 weeks (#1702)](https://github.com/dateutil/dateutil/pull/1702) | ![In review](https://img.shields.io/badge/in%20review-f58220?style=flat-square) |
+| [Awesome AI Plugins](https://github.com/hashgraph-online/awesome-ai-plugins) | [Opaline listed in the Agent Skills catalog (#1700)](https://github.com/hashgraph-online/awesome-ai-plugins/pull/1700) | ![Merged](https://img.shields.io/badge/merged-8957e5?style=flat-square) |
+| [rust-anything](https://github.com/erkamyaman/rust-anything) | [Bridge Java `BigDecimal` methods as String seams (#1677)](https://github.com/erkamyaman/rust-anything/pull/1677) | ![Merged](https://img.shields.io/badge/merged-8957e5?style=flat-square) |
+| [rust-anything](https://github.com/erkamyaman/rust-anything) | [Edge cases in number and text handling (#1678)](https://github.com/erkamyaman/rust-anything/pull/1678) | ![Merged](https://img.shields.io/badge/merged-8957e5?style=flat-square) |
+| [rust-anything](https://github.com/erkamyaman/rust-anything) | [Skip comments inside parameter lists in four languages (#2091)](https://github.com/erkamyaman/rust-anything/pull/2091) | ![In review](https://img.shields.io/badge/in%20review-f58220?style=flat-square) |
+| [rust-anything](https://github.com/erkamyaman/rust-anything) | [Python `Literal` and `Annotated` type hints (#2092)](https://github.com/erkamyaman/rust-anything/pull/2092) | ![In review](https://img.shields.io/badge/in%20review-f58220?style=flat-square) |
+| [rust-anything](https://github.com/erkamyaman/rust-anything) | [Keep structs whose fields JSON cannot carry (#2093)](https://github.com/erkamyaman/rust-anything/pull/2093) | ![In review](https://img.shields.io/badge/in%20review-f58220?style=flat-square) |
+| [rust-anything](https://github.com/erkamyaman/rust-anything) | [Shadow mode: say what is printed and what is journaled (#2094)](https://github.com/erkamyaman/rust-anything/pull/2094) | ![In review](https://img.shields.io/badge/in%20review-f58220?style=flat-square) |
 
 ## Activity
 
