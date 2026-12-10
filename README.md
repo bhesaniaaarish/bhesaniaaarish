@@ -42,7 +42,6 @@ December 2026: 14 pull requests to 6 open-source projects, including Juspay Hype
 | [rust-anything](https://github.com/erkamyaman/rust-anything) | [Edge cases in number and text handling (#1678)](https://github.com/erkamyaman/rust-anything/pull/1678) | ![Merged](https://img.shields.io/badge/merged-8957e5?style=flat-square) |
 | [rust-anything](https://github.com/erkamyaman/rust-anything) | [Skip comments inside parameter lists in four languages (#2091)](https://github.com/erkamyaman/rust-anything/pull/2091) | ![In review](https://img.shields.io/badge/in%20review-f58220?style=flat-square) |
 | [rust-anything](https://github.com/erkamyaman/rust-anything) | [Python `Literal` and `Annotated` type hints (#2092)](https://github.com/erkamyaman/rust-anything/pull/2092) | ![In review](https://img.shields.io/badge/in%20review-f58220?style=flat-square) |
-| [rust-anything](https://github.com/erkamyaman/rust-anything) | [Keep structs whose fields JSON cannot carry (#2093)](https://github.com/erkamyaman/rust-anything/pull/2093) | ![In review](https://img.shields.io/badge/in%20review-f58220?style=flat-square) |
 | [rust-anything](https://github.com/erkamyaman/rust-anything) | [Shadow mode: say what is printed and what is journaled (#2094)](https://github.com/erkamyaman/rust-anything/pull/2094) | ![In review](https://img.shields.io/badge/in%20review-f58220?style=flat-square) |
 
 ## Activity
