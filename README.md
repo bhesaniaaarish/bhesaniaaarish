@@ -30,7 +30,7 @@ I build AI skills, agent harnesses and payments systems.
 
 [![Rust Anything: Contributor](https://raw.githubusercontent.com/erkamyaman/rust-anything/contributors/bhesaniaaarish/badge.svg)](https://github.com/erkamyaman/rust-anything/commits?author=bhesaniaaarish)
 
-December 2026: 15 pull requests to 6 open-source projects, including Juspay Hyperswitch, NPCI Drunix and dateutil. The Stripe idempotency fix drew a positive review from a Juspay engineer.
+December 2026: 15 pull requests to 6 open-source projects, including Juspay Hyperswitch, NPCI Drunix and dateutil. Five pull requests are merged into rust-anything, which earned the project's Contributor badge. The Stripe idempotency fix drew a positive review from a Juspay engineer.
 
 | Project | Contribution | Status |
 |---|---|---|
@@ -42,9 +42,9 @@ December 2026: 15 pull requests to 6 open-source projects, including Juspay Hype
 | [Awesome AI Plugins](https://github.com/hashgraph-online/awesome-ai-plugins) | [Opaline listed in the Agent Skills catalog (#1700)](https://github.com/hashgraph-online/awesome-ai-plugins/pull/1700) | ![Merged](https://img.shields.io/badge/merged-8957e5?style=flat-square) |
 | [rust-anything](https://github.com/erkamyaman/rust-anything) | [Bridge Java `BigDecimal` methods as String seams (#1677)](https://github.com/erkamyaman/rust-anything/pull/1677) | ![Merged](https://img.shields.io/badge/merged-8957e5?style=flat-square) |
 | [rust-anything](https://github.com/erkamyaman/rust-anything) | [Edge cases in number and text handling (#1678)](https://github.com/erkamyaman/rust-anything/pull/1678) | ![Merged](https://img.shields.io/badge/merged-8957e5?style=flat-square) |
-| [rust-anything](https://github.com/erkamyaman/rust-anything) | [Skip comments inside parameter lists in four languages (#2091)](https://github.com/erkamyaman/rust-anything/pull/2091) | ![In review](https://img.shields.io/badge/in%20review-f58220?style=flat-square) |
+| [rust-anything](https://github.com/erkamyaman/rust-anything) | [Skip comments inside parameter lists in four languages (#2091)](https://github.com/erkamyaman/rust-anything/pull/2091) | ![Merged](https://img.shields.io/badge/merged-8957e5?style=flat-square) |
 | [rust-anything](https://github.com/erkamyaman/rust-anything) | [Python `Literal` and `Annotated` type hints (#2092)](https://github.com/erkamyaman/rust-anything/pull/2092) | ![Merged](https://img.shields.io/badge/merged-8957e5?style=flat-square) |
-| [rust-anything](https://github.com/erkamyaman/rust-anything) | [Read NaN and Infinity as numbers in `diff` (#2104)](https://github.com/erkamyaman/rust-anything/pull/2104) | ![In review](https://img.shields.io/badge/in%20review-f58220?style=flat-square) |
+| [rust-anything](https://github.com/erkamyaman/rust-anything) | [Read NaN and Infinity as numbers in `diff` (#2104)](https://github.com/erkamyaman/rust-anything/pull/2104) | ![Merged](https://img.shields.io/badge/merged-8957e5?style=flat-square) |
 
 ## Activity
 
