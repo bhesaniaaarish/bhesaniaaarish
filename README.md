@@ -28,7 +28,7 @@ I build AI skills, agent harnesses and payments systems.
 <img src="https://img.shields.io/badge/rust-1.91%2B-2ec5ee?style=for-the-badge&logo=rust&labelColor=0e1b2a" alt="Rust"/>
 
 Open-source Rust cryptography that keeps data confidential when algorithms break. Every key is woven from several independent post-quantum and classical algorithms, signatures carry a pre-committed recovery key, and the system detects a break and tightens policy on its own. 60 live attacks run against the real code: 56 survived, 4 broken by design and documented, 0 unexpected.
-**[Website](https://bhesaniaaarish.github.io/abri/)** &middot; **[Code](https://github.com/bhesaniaaarish/abri)** &middot; **[White paper](https://github.com/bhesaniaaarish/abri/blob/main/docs/WHITEPAPER.md)**
+**[Website](https://bhesaniaaarish.github.io/abri/)** &middot; **[Code](https://github.com/bhesaniaaarish/abri)** &middot; **[White paper](https://bhesaniaaarish.github.io/abri/whitepaper.html)**
 
 ### Opaline: glass design skills for AI agents
 
