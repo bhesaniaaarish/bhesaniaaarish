@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Segoe+UI&weight=600&size=22&pause=1200&color=F58220&center=true&vCenter=true&width=700&lines=AI+skills+and+agent+harnesses;Payments+engineering;Glass+design+skills+for+AI+agents" alt="Typing banner"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Segoe+UI&weight=600&size=22&pause=1200&color=F58220&center=true&vCenter=true&width=700&lines=Abri:+encryption+that+survives+quantum+and+AI+attacks;AI+skills+and+agent+harnesses;Payments+engineering;Glass+design+skills+for+AI+agents" alt="Typing banner"/>
 </p>
 
 ## About
@@ -12,10 +12,23 @@ I build AI skills, agent harnesses and payments systems.
 
 - **AI skills:** reusable skills that let AI agents do real work end to end, with checks at every step
 - **Agent harnesses:** the tooling around an agent: planning, testing, review and safe delivery
+- **Cryptography:** Abri, encryption built to survive the break of the algorithms it uses
 - **Payments:** payment rails, settlement and the systems that move money correctly
 - **Open source:** skills and fixes that anyone can install, each tested and proven
 
 ## Open source
+
+<a href="https://github.com/bhesaniaaarish/abri"><img src="https://raw.githubusercontent.com/bhesaniaaarish/abri/main/docs/brand/abri-social.png" alt="Abri: encryption that survives quantum and AI attacks" width="100%"/></a>
+
+### Abri: encryption that survives quantum and AI attacks
+
+<a href="https://github.com/bhesaniaaarish/abri"><img src="https://img.shields.io/github/stars/bhesaniaaarish/abri?style=for-the-badge&color=e3c53a&labelColor=0e1b2a&label=stars" alt="Stars"/></a>
+<a href="https://github.com/bhesaniaaarish/abri/releases/tag/v0.1.0"><img src="https://img.shields.io/github/v/release/bhesaniaaarish/abri?include_prereleases&style=for-the-badge&color=c22a36&labelColor=0e1b2a" alt="Release"/></a>
+<a href="https://github.com/bhesaniaaarish/abri/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/bhesaniaaarish/abri/ci.yml?branch=main&style=for-the-badge&label=CI&labelColor=0e1b2a" alt="CI"/></a>
+<img src="https://img.shields.io/badge/rust-1.91%2B-2ec5ee?style=for-the-badge&logo=rust&labelColor=0e1b2a" alt="Rust"/>
+
+Open-source Rust cryptography that keeps data confidential when algorithms break. Every key is woven from several independent post-quantum and classical algorithms, signatures carry a pre-committed recovery key, and the system detects a break and tightens policy on its own. 60 live attacks run against the real code: 56 survived, 4 broken by design and documented, 0 unexpected.
+**[Website](https://bhesaniaaarish.github.io/abri/)** &middot; **[Code](https://github.com/bhesaniaaarish/abri)** &middot; **[White paper](https://github.com/bhesaniaaarish/abri/blob/main/docs/WHITEPAPER.md)**
 
 ### Opaline: glass design skills for AI agents
 
