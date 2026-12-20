@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Segoe+UI&weight=600&size=22&pause=1200&color=F58220&center=true&vCenter=true&width=700&lines=Abri:+encryption+that+survives+quantum+and+AI+attacks;AI+skills+and+agent+harnesses;Payments+engineering;Glass+design+skills+for+AI+agents" alt="Typing banner"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Segoe+UI&weight=600&size=22&pause=1200&color=F58220&center=true&vCenter=true&width=700&lines=Abri:+encryption+that+survives+quantum+and+AI+attacks;AI+skills+and+agent+harnesses;Security+skills+for+AI+agents;Payments+engineering;Glass+design+skills+for+AI+agents" alt="Typing banner"/>
 </p>
 
 ## About
@@ -48,6 +48,18 @@ A fork of Abri for payments: post-quantum messaging between parties, a central s
 
 16 glass themes, editable PowerPoint decks, Word documents, posters and diagrams, as skills any AI agent can use.
 **[Get the skills](https://github.com/bhesaniaaarish/glass-design-skills)**
+
+### Dance of Dragons: security skills for AI agents
+
+<a href="https://github.com/bhesaniaaarish/dance-of-dragons"><img src="https://raw.githubusercontent.com/bhesaniaaarish/dance-of-dragons/main/assets/brand-v2/social.png" alt="Dance of Dragons: evidence-grade security assessment and fuzzing harnesses for AI agents" width="100%"/></a>
+
+<a href="https://github.com/bhesaniaaarish/dance-of-dragons"><img src="https://img.shields.io/github/stars/bhesaniaaarish/dance-of-dragons?style=for-the-badge&color=e3c53a&labelColor=0e1b2a&label=stars" alt="Stars"/></a>
+<a href="https://github.com/bhesaniaaarish/dance-of-dragons/actions/workflows/validate.yml"><img src="https://img.shields.io/github/actions/workflow/status/bhesaniaaarish/dance-of-dragons/validate.yml?branch=main&style=for-the-badge&label=CI&labelColor=0e1b2a" alt="CI"/></a>
+<img src="https://img.shields.io/badge/license-MIT-0b2a5b?style=for-the-badge" alt="MIT"/>
+<img src="https://img.shields.io/badge/scope-defensive%20only-c99319?style=for-the-badge&labelColor=0e1b2a" alt="Defensive only"/>
+
+Two skills any AI agent can load for security work you are authorized to run. dance-of-dragons-defense turns an authorized assessment into something you can prove: scope enforced in code, a lab that rolls back before you touch it, every action logged, findings deduplicated and scored, and an evidence bundle a third party can verify without rerunning anything. dance-of-dragons-forge builds deterministic, sanitizer-instrumented fuzzing harnesses for code you own, across seven languages, with corpus, dictionary, crash triage and CI. Defensive by design: no exploit weaponization, no command and control, no exfiltration, no anti-forensics.
+**[Code](https://github.com/bhesaniaaarish/dance-of-dragons)** &middot; **[Whitepaper](https://github.com/bhesaniaaarish/dance-of-dragons/blob/main/docs/whitepaper.md)**
 
 ### Contributions
 
