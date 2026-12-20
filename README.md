@@ -13,7 +13,7 @@ I build AI skills, agent harnesses and payments systems.
 - **AI skills:** reusable skills that let AI agents do real work end to end, with checks at every step
 - **Agent harnesses:** the tooling around an agent: planning, testing, review and safe delivery
 - **Cryptography:** Abri, encryption built to survive the break of the algorithms it uses
-- **Payments:** payment rails, settlement and the systems that move money correctly
+- **Payments:** payment rails, settlement and the systems that move money correctly, including post-quantum payment messaging in abri-payments-modular
 - **Open source:** skills and fixes that anyone can install, each tested and proven
 
 ## Open source
@@ -30,6 +30,16 @@ I build AI skills, agent harnesses and payments systems.
 Open-source Rust cryptography that keeps data confidential when algorithms break. Every key is woven from several independent post-quantum and classical algorithms, signatures carry a pre-committed recovery key, and the system detects a break and tightens policy on its own. 60 live attacks run against the real code: 56 survived, 4 broken by design and documented, 0 unexpected.
 **[Website](https://bhesaniaaarish.github.io/abri/)** &middot; **[Code](https://github.com/bhesaniaaarish/abri)** &middot; **[White paper](https://bhesaniaaarish.github.io/abri/whitepaper.html)**
 
+### abri-payments-modular: post-quantum payment messaging
+
+<a href="https://github.com/bhesaniaaarish/abri-payments-modular"><img src="https://img.shields.io/github/stars/bhesaniaaarish/abri-payments-modular?style=for-the-badge&color=e3c53a&labelColor=0e1b2a&label=stars" alt="Stars"/></a>
+<a href="https://github.com/bhesaniaaarish/abri-payments-modular/actions/workflows/payments.yml"><img src="https://img.shields.io/github/actions/workflow/status/bhesaniaaarish/abri-payments-modular/payments.yml?branch=main&style=for-the-badge&label=payments&labelColor=0e1b2a" alt="Payments CI"/></a>
+<img src="https://img.shields.io/badge/crypto-AWS--LC%20FIPS%20140--3-3fd08a?style=for-the-badge&labelColor=0e1b2a" alt="AWS-LC FIPS 140-3"/>
+<img src="https://img.shields.io/badge/rust-1.91%2B-2ec5ee?style=for-the-badge&logo=rust&labelColor=0e1b2a" alt="Rust"/>
+
+A fork of Abri for payments: post-quantum messaging between parties, a central switch and third-party token issuers, on the FIPS 140-3 validated AWS-LC module. The switch routes by re-wrapping only the data key, or translates by opening, verifying and re-sealing; one offline root certifies every party, and a signed break notice moves every party to the next intact algorithm profile.
+**[Code](https://github.com/bhesaniaaarish/abri-payments-modular)** &middot; **[White paper](https://bhesaniaaarish.github.io/abri/payments/)**
+
 ### Opaline: glass design skills for AI agents
 
 <a href="https://github.com/bhesaniaaarish/glass-design-skills"><img src="https://img.shields.io/github/stars/bhesaniaaarish/glass-design-skills?style=for-the-badge&color=f58220&label=stars" alt="Stars"/></a>
@@ -43,7 +53,7 @@ Open-source Rust cryptography that keeps data confidential when algorithms break
 
 [![Rust Anything: Contributor](https://raw.githubusercontent.com/erkamyaman/rust-anything/contributors/bhesaniaaarish/badge.svg)](https://github.com/erkamyaman/rust-anything/commits?author=bhesaniaaarish)
 
-December 2026: 15 pull requests to 6 open-source projects, including Juspay Hyperswitch, NPCI Drunix and dateutil. Five pull requests are merged into rust-anything, which earned the project's Contributor badge. The Stripe idempotency fix drew a positive review from a Juspay engineer.
+December 2026: 10 pull requests merged, nine into rust-anything and one into Awesome AI Plugins, with more in review at Juspay Hyperswitch, NPCI Drunix and dateutil. The rust-anything work earned the project's Contributor badge. The Stripe idempotency fix drew a positive review from a Juspay engineer.
 
 | Project | Contribution | Status |
 |---|---|---|
@@ -58,6 +68,10 @@ December 2026: 15 pull requests to 6 open-source projects, including Juspay Hype
 | [rust-anything](https://github.com/erkamyaman/rust-anything) | [Skip comments inside parameter lists in four languages (#2091)](https://github.com/erkamyaman/rust-anything/pull/2091) | ![Merged](https://img.shields.io/badge/merged-8957e5?style=flat-square) |
 | [rust-anything](https://github.com/erkamyaman/rust-anything) | [Python `Literal` and `Annotated` type hints (#2092)](https://github.com/erkamyaman/rust-anything/pull/2092) | ![Merged](https://img.shields.io/badge/merged-8957e5?style=flat-square) |
 | [rust-anything](https://github.com/erkamyaman/rust-anything) | [Read NaN and Infinity as numbers in `diff` (#2104)](https://github.com/erkamyaman/rust-anything/pull/2104) | ![Merged](https://img.shields.io/badge/merged-8957e5?style=flat-square) |
+| [rust-anything](https://github.com/erkamyaman/rust-anything) | [Decode RFC 2047 encoded words in linear time (#2675)](https://github.com/erkamyaman/rust-anything/pull/2675) | ![Merged](https://img.shields.io/badge/merged-8957e5?style=flat-square) |
+| [rust-anything](https://github.com/erkamyaman/rust-anything) | [Bound the request line and the number of running tool calls in the MCP server (#2695)](https://github.com/erkamyaman/rust-anything/pull/2695) | ![Merged](https://img.shields.io/badge/merged-8957e5?style=flat-square) |
+| [rust-anything](https://github.com/erkamyaman/rust-anything) | [Bound the request head and chunk framing lines of the HTTP sink (#2696)](https://github.com/erkamyaman/rust-anything/pull/2696) | ![Merged](https://img.shields.io/badge/merged-8957e5?style=flat-square) |
+| [rust-anything](https://github.com/erkamyaman/rust-anything) | [Pin actions/checkout to a commit in the Homebrew release job (#2697)](https://github.com/erkamyaman/rust-anything/pull/2697) | ![Merged](https://img.shields.io/badge/merged-8957e5?style=flat-square) |
 
 ## Activity
 
