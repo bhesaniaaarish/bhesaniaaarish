@@ -1,0 +1,204 @@
+{
+ "title": "Aarish Bhesania",
+ "author": "Aarish Bhesania",
+ "look": "sapphire",
+ "lines": "none",
+ "slides": [
+  {
+   "page": "cover",
+   "title": "Aarish",
+   "control": [
+    [
+     "Author",
+     "Aarish Bhesania"
+    ]
+   ]
+  },
+  {
+   "page": "combo",
+   "title": "Aarish **Bhesania**",
+   "lead": "I build the tools AI agents work with, and the checks that prove the work.",
+   "grid": [
+    12,
+    6
+   ],
+   "parts": [
+    {
+     "at": [
+      0,
+      0,
+      12,
+      6
+     ],
+     "kind": "scene",
+     "lay": "row",
+     "gap": 0.75,
+     "stage": "plinths",
+     "items": [
+      {
+       "solid": "laptop",
+       "size": [
+        1.7,
+        2.4,
+        1.5
+       ],
+       "text": "Opaline",
+       "sub": "Design studio harness"
+      },
+      {
+       "solid": "box",
+       "size": [
+        1.7,
+        1.7,
+        1.35
+       ],
+       "icon": "lock-simple",
+       "text": "Abri",
+       "sub": "Encryption that survives a break"
+      },
+      {
+       "solid": "server",
+       "size": [
+        1.8,
+        1.8,
+        2.3
+       ],
+       "tone": "main",
+       "text": "Your agent",
+       "sub": "Claude, ChatGPT, any AI"
+      },
+      {
+       "solid": "cylinder",
+       "size": [
+        1.8,
+        1.8,
+        1.1
+       ],
+       "icon": "target",
+       "tone": "highlight",
+       "text": "Dance of Dragons",
+       "sub": "Security tests with evidence"
+      },
+      {
+       "solid": "papers",
+       "size": [
+        1.5,
+        2.0,
+        0.6
+       ],
+       "count": 7,
+       "text": "Open source",
+       "sub": "29 pull requests merged"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "combo",
+   "title": "Built, tested, **then given away**",
+   "lead": "Fixes in other people's projects, and how each one is made.",
+   "grid": [
+    12,
+    6
+   ],
+   "parts": [
+    {
+     "at": [
+      0,
+      0,
+      3.4,
+      2.3
+     ],
+     "kind": "number",
+     "name": "Merged",
+     "value": "29",
+     "sub": "28 in Rust Anything, 1 in Awesome AI Plugins"
+    },
+    {
+     "at": [
+      3.4,
+      0,
+      3.9,
+      2.3
+     ],
+     "kind": "number",
+     "name": "Badge earned",
+     "value": "Core",
+     "sub": "Core contributor, Rust Anything"
+    },
+    {
+     "at": [
+      0,
+      2.3,
+      7.3,
+      3.7
+     ],
+     "kind": "items",
+     "name": "In review now",
+     "items": [
+      [
+       "Stripe retries without double charges",
+       "Hyperswitch",
+       "credit-card"
+      ],
+      [
+       "Callback signatures checked for real",
+       "Hyperswitch Prism",
+       "shield-check"
+      ],
+      [
+       "ISO weeks that do not exist",
+       "dateutil",
+       "clock"
+      ],
+      [
+       "No crash on a missing file",
+       "tokei",
+       "file-text"
+      ],
+      [
+       "No crash on a short commit id",
+       "git-cliff",
+       "git-branch"
+      ]
+     ]
+    },
+    {
+     "at": [
+      7.3,
+      0,
+      4.7,
+      6
+     ],
+     "kind": "steps",
+     "name": "How I work",
+     "across": false,
+     "focus": 2,
+     "items": [
+      [
+       "Find the real problem",
+       "Reproduce it before writing a line"
+      ],
+      [
+       "Build the smallest fix",
+       "One change, one reason"
+      ],
+      [
+       "Try to break it",
+       "Plant a wrong answer; the test must catch it"
+      ],
+      [
+       "Review with fresh eyes",
+       "A second agent that has not seen the work"
+      ],
+      [
+       "Ship and stay",
+       "Answer the reviewer, fix what they find"
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}
