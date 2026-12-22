@@ -19,7 +19,7 @@ I make skills and harnesses that let AI agents do real work: design it, secure i
 <img src="https://img.shields.io/badge/licence-MIT-7BE3A9?style=for-the-badge&labelColor=0B1C44" alt="MIT licence">
 </p>
 
-Your AI writes the words. Opaline draws PowerPoint, Word, Excel, web and draw.io files that you can change by hand, and PDF, pictures and 3D files to send. Five review agents check the work before you call it final. **The pictures on this page were made with it.**
+Your AI writes the words. Opaline draws PowerPoint, Word, Excel, web and draw.io files that you can change by hand, and PDF, pictures and 3D files to send. Five review agents check the work before you call it final. **It drew the first picture on this page and the four below.**
 
 | | |
 |---|---|
