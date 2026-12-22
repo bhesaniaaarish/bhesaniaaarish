@@ -63,9 +63,9 @@ Two skills any AI agent can load for security work you are authorized to run. da
 
 ### Contributions
 
-[![Rust Anything: Contributor](https://raw.githubusercontent.com/erkamyaman/rust-anything/contributors/bhesaniaaarish/badge.svg)](https://github.com/erkamyaman/rust-anything/commits?author=bhesaniaaarish)
+[![Rust Anything: Core contributor](https://raw.githubusercontent.com/erkamyaman/rust-anything/contributors/bhesaniaaarish/badge.svg)](https://github.com/erkamyaman/rust-anything/commits?author=bhesaniaaarish)
 
-December 2026: 10 pull requests merged, nine into rust-anything and one into Awesome AI Plugins, with more in review at Juspay Hyperswitch, NPCI Drunix and dateutil. The rust-anything work earned the project's Contributor badge. The Stripe idempotency fix drew a positive review from a Juspay engineer.
+December 2026: 23 pull requests merged, 22 into rust-anything and one into Awesome AI Plugins, with more in review at Juspay Hyperswitch, NPCI Drunix, dateutil, tokei and git-cliff. The rust-anything work earned the project's Core contributor badge. The Stripe idempotency fix drew a positive review from a Juspay engineer.
 
 | Project | Contribution | Status |
 |---|---|---|
@@ -73,7 +73,13 @@ December 2026: 10 pull requests merged, nine into rust-anything and one into Awe
 | [Hyperswitch Prism](https://github.com/juspay/hyperswitch-prism) | [PhonePe: verify the callback checksum over the response and salt key (#3028)](https://github.com/juspay/hyperswitch-prism/pull/3028) | ![In review](https://img.shields.io/badge/in%20review-f58220?style=flat-square) |
 | [Drunix](https://github.com/npci/drunix) | [Commit each block in one SQL transaction; batch multi-key reads (#23)](https://github.com/npci/drunix/pull/23) | ![In review](https://img.shields.io/badge/in%20review-f58220?style=flat-square) |
 | [Drunix](https://github.com/npci/drunix) | [Run the state database tests against PostgreSQL in CI (#24)](https://github.com/npci/drunix/pull/24) | ![In review](https://img.shields.io/badge/in%20review-f58220?style=flat-square) |
+| [Drunix](https://github.com/npci/drunix) | [Return whole ranges and query results, and honour bookmarks (#26)](https://github.com/npci/drunix/pull/26) | ![In review](https://img.shields.io/badge/in%20review-f58220?style=flat-square) |
 | [dateutil](https://github.com/dateutil/dateutil) | [Reject ISO week 53 in years that have only 52 weeks (#1702)](https://github.com/dateutil/dateutil/pull/1702) | ![In review](https://img.shields.io/badge/in%20review-f58220?style=flat-square) |
+| [tokei](https://github.com/XAMPPRocky/tokei) | [Report an `--input` that cannot be read instead of panicking (#1413)](https://github.com/XAMPPRocky/tokei/pull/1413) | ![In review](https://img.shields.io/badge/in%20review-f58220?style=flat-square) |
+| [tokei](https://github.com/XAMPPRocky/tokei) | [Return an empty slice when trimming leaves an inverted range (#1414)](https://github.com/XAMPPRocky/tokei/pull/1414) | ![In review](https://img.shields.io/badge/in%20review-f58220?style=flat-square) |
+| [git-cliff](https://github.com/orhun/git-cliff) | [Do not panic on a commit id shorter than 7 bytes (#1703)](https://github.com/orhun/git-cliff/pull/1703) | ![In review](https://img.shields.io/badge/in%20review-f58220?style=flat-square) |
+| [rust-anything](https://github.com/erkamyaman/rust-anything) | [Keep the handoff tests from failing every Tuesday (#2849)](https://github.com/erkamyaman/rust-anything/pull/2849) | ![In review](https://img.shields.io/badge/in%20review-f58220?style=flat-square) |
+| [rust-anything](https://github.com/erkamyaman/rust-anything) | [Leave out on macOS two tests that need a file name that is not UTF-8 (#2850)](https://github.com/erkamyaman/rust-anything/pull/2850) | ![In review](https://img.shields.io/badge/in%20review-f58220?style=flat-square) |
 | [Awesome AI Plugins](https://github.com/hashgraph-online/awesome-ai-plugins) | [Opaline listed in the Agent Skills catalog (#1700)](https://github.com/hashgraph-online/awesome-ai-plugins/pull/1700) | ![Merged](https://img.shields.io/badge/merged-8957e5?style=flat-square) |
 | [rust-anything](https://github.com/erkamyaman/rust-anything) | [Bridge Java `BigDecimal` methods as String seams (#1677)](https://github.com/erkamyaman/rust-anything/pull/1677) | ![Merged](https://img.shields.io/badge/merged-8957e5?style=flat-square) |
 | [rust-anything](https://github.com/erkamyaman/rust-anything) | [Edge cases in number and text handling (#1678)](https://github.com/erkamyaman/rust-anything/pull/1678) | ![Merged](https://img.shields.io/badge/merged-8957e5?style=flat-square) |
@@ -84,6 +90,19 @@ December 2026: 10 pull requests merged, nine into rust-anything and one into Awe
 | [rust-anything](https://github.com/erkamyaman/rust-anything) | [Bound the request line and the number of running tool calls in the MCP server (#2695)](https://github.com/erkamyaman/rust-anything/pull/2695) | ![Merged](https://img.shields.io/badge/merged-8957e5?style=flat-square) |
 | [rust-anything](https://github.com/erkamyaman/rust-anything) | [Bound the request head and chunk framing lines of the HTTP sink (#2696)](https://github.com/erkamyaman/rust-anything/pull/2696) | ![Merged](https://img.shields.io/badge/merged-8957e5?style=flat-square) |
 | [rust-anything](https://github.com/erkamyaman/rust-anything) | [Pin actions/checkout to a commit in the Homebrew release job (#2697)](https://github.com/erkamyaman/rust-anything/pull/2697) | ![Merged](https://img.shields.io/badge/merged-8957e5?style=flat-square) |
+| [rust-anything](https://github.com/erkamyaman/rust-anything) | [Keep the traps a recording already has when `app record` runs again (#2819)](https://github.com/erkamyaman/rust-anything/pull/2819) | ![Merged](https://img.shields.io/badge/merged-8957e5?style=flat-square) |
+| [rust-anything](https://github.com/erkamyaman/rust-anything) | [Read digits after a non-ASCII letter as part of the identifier (#2825)](https://github.com/erkamyaman/rust-anything/pull/2825) | ![Merged](https://img.shields.io/badge/merged-8957e5?style=flat-square) |
+| [rust-anything](https://github.com/erkamyaman/rust-anything) | [Keep the bytes of a multi-line string default in the Ruby wrapper (#2826)](https://github.com/erkamyaman/rust-anything/pull/2826) | ![Merged](https://img.shields.io/badge/merged-8957e5?style=flat-square) |
+| [rust-anything](https://github.com/erkamyaman/rust-anything) | [Refuse recording metadata that is not an object (#2827)](https://github.com/erkamyaman/rust-anything/pull/2827) | ![Merged](https://img.shields.io/badge/merged-8957e5?style=flat-square) |
+| [rust-anything](https://github.com/erkamyaman/rust-anything) | [Write the stamped recording through a temporary file (#2828)](https://github.com/erkamyaman/rust-anything/pull/2828) | ![Merged](https://img.shields.io/badge/merged-8957e5?style=flat-square) |
+| [rust-anything](https://github.com/erkamyaman/rust-anything) | [Ignore `Expect: 100-continue` on an HTTP/1.0 request (#2829)](https://github.com/erkamyaman/rust-anything/pull/2829) | ![Merged](https://img.shields.io/badge/merged-8957e5?style=flat-square) |
+| [rust-anything](https://github.com/erkamyaman/rust-anything) | [Limit the buffered request body to 16 MiB (#2830)](https://github.com/erkamyaman/rust-anything/pull/2830) | ![Merged](https://img.shields.io/badge/merged-8957e5?style=flat-square) |
+| [rust-anything](https://github.com/erkamyaman/rust-anything) | [Judge a .NET date format's length as written (#2831)](https://github.com/erkamyaman/rust-anything/pull/2831) | ![Merged](https://img.shields.io/badge/merged-8957e5?style=flat-square) |
+| [rust-anything](https://github.com/erkamyaman/rust-anything) | [Type a Python bytes default as `pybytes` (#2832)](https://github.com/erkamyaman/rust-anything/pull/2832) | ![Merged](https://img.shields.io/badge/merged-8957e5?style=flat-square) |
+| [rust-anything](https://github.com/erkamyaman/rust-anything) | [Accept command-line arguments that are not UTF-8 (#2833)](https://github.com/erkamyaman/rust-anything/pull/2833) | ![Merged](https://img.shields.io/badge/merged-8957e5?style=flat-square) |
+| [rust-anything](https://github.com/erkamyaman/rust-anything) | [Export a C function named `self` under a Rust name that compiles (#2834)](https://github.com/erkamyaman/rust-anything/pull/2834) | ![Merged](https://img.shields.io/badge/merged-8957e5?style=flat-square) |
+| [rust-anything](https://github.com/erkamyaman/rust-anything) | [Count a recording name split over string literals as a read of the recording (#2835)](https://github.com/erkamyaman/rust-anything/pull/2835) | ![Merged](https://img.shields.io/badge/merged-8957e5?style=flat-square) |
+| [rust-anything](https://github.com/erkamyaman/rust-anything) | [Give each held-out test's bridged crate its own package name (#2840)](https://github.com/erkamyaman/rust-anything/pull/2840) | ![Merged](https://img.shields.io/badge/merged-8957e5?style=flat-square) |
 
 ## Activity
 
