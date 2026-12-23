@@ -21,7 +21,7 @@ I make skills and harnesses that let AI agents do real work: design it, secure i
 
 Your AI writes the words. Opaline draws PowerPoint, Word, Excel, web and draw.io files that you can change by hand, and PDF, pictures and 3D files to send. Five review agents check the work before you call it final. **It drew the first picture on this page and the four below.**
 
-<p align="center"><a href="https://github.com/bhesaniaaarish/opaline-design-harness/raw/main/download/Opaline-2-film.mp4"><img src="assets/opaline-film.gif" alt="The Opaline film in short: one idea, the whole system, a turbine turning, a box moved by hand, any colour" width="520"></a><br><a href="https://github.com/bhesaniaaarish/opaline-design-harness/raw/main/download/Opaline-2-film.mp4"><b>Watch the whole film</b></a>, 42 seconds, no sound</p>
+<p align="center"><a href="https://github.com/bhesaniaaarish/opaline-design-harness/raw/main/download/Opaline-2-film.mp4"><img src="assets/opaline-film.gif" alt="The Opaline film in short: a flat AI slide with a typo, then Opaline, the whole system, a turbine turning, a box moved by hand, any colour" width="520"></a><br><a href="https://github.com/bhesaniaaarish/opaline-design-harness/raw/main/download/Opaline-2-film.mp4"><b>Watch the whole film</b></a>, 51 seconds, no sound</p>
 
 | | |
 |---|---|
