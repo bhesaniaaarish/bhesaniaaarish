@@ -108,7 +108,7 @@
       0,
       0,
       3.4,
-      2.3
+      2.0
      ],
      "kind": "number",
      "name": "Merged",
@@ -120,7 +120,7 @@
       3.4,
       0,
       3.9,
-      2.3
+      2.0
      ],
      "kind": "number",
      "name": "Badge earned",
@@ -130,9 +130,9 @@
     {
      "at": [
       0,
-      2.3,
+      2.0,
       7.3,
-      3.7
+      4.0
      ],
      "kind": "items",
      "name": "In review now",
@@ -146,6 +146,16 @@
        "Callback signatures checked for real",
        "Hyperswitch Prism",
        "shield-check"
+      ],
+      [
+       "Each block in one database transaction",
+       "Drunix",
+       "database"
+      ],
+      [
+       "Whole ranges and working bookmarks",
+       "Drunix",
+       "table"
       ],
       [
        "ISO weeks that do not exist",

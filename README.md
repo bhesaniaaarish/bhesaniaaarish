@@ -21,6 +21,8 @@ I make skills and harnesses that let AI agents do real work: design it, secure i
 
 Your AI writes the words. Opaline draws PowerPoint, Word, Excel, web and draw.io files that you can change by hand, and PDF, pictures and 3D files to send. Five review agents check the work before you call it final. **It drew the first picture on this page and the four below.**
 
+<p align="center"><a href="https://github.com/bhesaniaaarish/opaline-design-harness/raw/main/download/Opaline-2-film.mp4"><img src="assets/opaline-film.gif" alt="The Opaline film in short: one idea, the whole system, a turbine turning, a box moved by hand, any colour" width="520"></a><br><a href="https://github.com/bhesaniaaarish/opaline-design-harness/raw/main/download/Opaline-2-film.mp4"><b>Watch the whole film</b></a>, 42 seconds, no sound</p>
+
 | | |
 |---|---|
 | <a href="https://github.com/bhesaniaaarish/opaline-design-harness"><img src="https://raw.githubusercontent.com/bhesaniaaarish/opaline-design-harness/main/docs/system.jpg" alt="A flood warning system on one glass plate"></a><br>**A whole system in one picture** | <a href="https://github.com/bhesaniaaarish/opaline-design-harness"><img src="https://raw.githubusercontent.com/bhesaniaaarish/opaline-design-harness/main/docs/turbine.jpg" alt="A turbine taken apart, down to the last bolt"></a><br>**Down to the last bolt, ready to print in 3D** |
@@ -44,7 +46,9 @@ Your AI writes the words. Opaline draws PowerPoint, Word, Excel, web and draw.io
 
 ## Open source
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/work-dark.jpg"><img src="assets/work-light.jpg" alt="29 pull requests merged, a Core contributor badge, five fixes in review, and the five steps of how I work" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/work-dark.jpg"><img src="assets/work-light.jpg" alt="29 pull requests merged, a Core contributor badge, seven fixes in review, and the five steps of how I work" width="100%"></picture>
+
+<a href="https://github.com/erkamyaman/rust-anything/pulls?q=is%3Apr+is%3Amerged+author%3Abhesaniaaarish"><img src="assets/rust-anything-core.jpg" alt="Aarish Bhesania, Core contributor to Rust Anything: 28 pull requests merged, number 17 of 145 contributors, on 23 December 2026" width="100%"></a>
 
 [![Rust Anything: Core contributor](https://raw.githubusercontent.com/erkamyaman/rust-anything/contributors/bhesaniaaarish/badge.svg)](https://github.com/erkamyaman/rust-anything/commits?author=bhesaniaaarish)
 
@@ -54,6 +58,9 @@ Your AI writes the words. Opaline draws PowerPoint, Word, Excel, web and draw.io
 |---|---|
 | [Hyperswitch](https://github.com/juspay/hyperswitch) | [Stripe: send an Idempotency-Key on every state-changing request (#15580)](https://github.com/juspay/hyperswitch/pull/15580) |
 | [Hyperswitch Prism](https://github.com/juspay/hyperswitch-prism) | [PhonePe: verify the callback checksum over the response and salt key (#3028)](https://github.com/juspay/hyperswitch-prism/pull/3028) |
+| [Drunix](https://github.com/npci/drunix) | [Commit each block in one SQL transaction; batch multi-key reads (#23)](https://github.com/npci/drunix/pull/23) |
+| [Drunix](https://github.com/npci/drunix) | [Run the state database tests against PostgreSQL in CI (#24)](https://github.com/npci/drunix/pull/24) |
+| [Drunix](https://github.com/npci/drunix) | [Return whole ranges and query results, and honour bookmarks (#26)](https://github.com/npci/drunix/pull/26) |
 | [dateutil](https://github.com/dateutil/dateutil) | [Reject ISO week 53 in years that have only 52 weeks (#1702)](https://github.com/dateutil/dateutil/pull/1702) |
 | [tokei](https://github.com/XAMPPRocky/tokei) | [Report an `--input` that cannot be read instead of panicking (#1413)](https://github.com/XAMPPRocky/tokei/pull/1413) |
 | [tokei](https://github.com/XAMPPRocky/tokei) | [Return an empty slice when trimming leaves an inverted range (#1414)](https://github.com/XAMPPRocky/tokei/pull/1414) |
