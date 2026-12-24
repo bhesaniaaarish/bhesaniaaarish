@@ -59,7 +59,7 @@ Six published in [Rust Anything](https://github.com/erkamyaman/rust-anything) on
 
 ## Open source
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/work-dark.jpg"><img src="assets/work-light.jpg" alt="31 pull requests merged, a Core contributor badge, seven fixes in review, and the five steps of how I work" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/work-dark.jpg"><img src="assets/work-light.jpg" alt="32 pull requests merged, a Core contributor badge, seven fixes in review, and the five steps of how I work" width="100%"></picture>
 
 <a href="https://github.com/erkamyaman/rust-anything/pulls?q=is%3Apr+is%3Amerged+author%3Abhesaniaaarish"><img src="assets/rust-anything-core.jpg" alt="Aarish Bhesania, Core contributor to Rust Anything: 28 pull requests merged, number 17 of 145 contributors, on 23 December 2026" width="100%"></a>
 
@@ -83,6 +83,7 @@ Six published in [Rust Anything](https://github.com/erkamyaman/rust-anything) on
 
 | Project | Fix |
 |---|---|
+| [Apache Groovy](https://github.com/apache/groovy) | [Write the correct UTF-16 byte order mark when writing through a Writer (#3482)](https://github.com/apache/groovy/commit/1abe7f8d8e) |
 | [Apache POI](https://github.com/apache/poi) | [`IntList.addAll` returns false for an empty argument (#1738)](https://github.com/apache/poi/pull/1738) |
 | [Apache POI](https://github.com/apache/poi) | [`IntList.removeAll` removes every occurrence, not only the first (#1737)](https://github.com/apache/poi/pull/1737) |
 | [Awesome AI Plugins](https://github.com/hashgraph-online/awesome-ai-plugins) | [Opaline listed in the Agent Skills catalog (#1700)](https://github.com/hashgraph-online/awesome-ai-plugins/pull/1700) |
