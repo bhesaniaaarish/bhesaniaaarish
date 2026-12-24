@@ -44,6 +44,19 @@ Your AI writes the words. Opaline draws PowerPoint, Word, Excel, web and draw.io
 
 **[abri-payments-modular](https://github.com/bhesaniaaarish/abri-payments-modular)** takes Abri to payment messages: post-quantum protection between parties, on a FIPS 140-3 validated module. [White paper](https://bhesaniaaarish.github.io/abri/payments/)
 
+## Security advisories credited to me
+
+Six published in [Rust Anything](https://github.com/erkamyaman/rust-anything) on 23 December 2026: three high, one medium, two low. Each was reported privately and published by the maintainer.
+
+| Severity | Advisory |
+|---|---|
+| **High** | [Crafted Cargo package name can delete a folder outside the build cache](https://github.com/erkamyaman/rust-anything/security/advisories/GHSA-4wch-mx4q-fj3p) |
+| **High** | [Crafted case file can delete or read folders outside the project](https://github.com/erkamyaman/rust-anything/security/advisories/GHSA-vhwf-4ccf-r9cc) |
+| **High** | [Crafted JavaScript export name can inject code into the generated Rust](https://github.com/erkamyaman/rust-anything/security/advisories/GHSA-9vcm-3hq7-v9j5) |
+| **Medium** | [Crafted names in rust-anything.json can inject code into generated wrappers](https://github.com/erkamyaman/rust-anything/security/advisories/GHSA-mfg9-cpc3-25mh) |
+| **Low** | [MCP server lets an agent allow a large float tolerance without asking](https://github.com/erkamyaman/rust-anything/security/advisories/GHSA-2q89-f3xh-xgr8) |
+| **Low** | [Crafted recording files can crash Rust Anything](https://github.com/erkamyaman/rust-anything/security/advisories/GHSA-73fj-w8g5-677c) |
+
 ## Open source
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/work-dark.jpg"><img src="assets/work-light.jpg" alt="29 pull requests merged, a Core contributor badge, seven fixes in review, and the five steps of how I work" width="100%"></picture>
