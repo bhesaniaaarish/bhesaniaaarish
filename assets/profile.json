@@ -88,7 +88,7 @@
        ],
        "count": 7,
        "text": "Open source",
-       "sub": "29 pull requests merged"
+       "sub": "31 pull requests merged"
       }
      ]
     }
@@ -112,8 +112,8 @@
      ],
      "kind": "number",
      "name": "Merged",
-     "value": "29",
-     "sub": "28 in Rust Anything, 1 in Awesome AI Plugins"
+     "value": "31",
+     "sub": "28 in Rust Anything, 2 in Apache POI, 1 in Awesome AI Plugins"
     },
     {
      "at": [
