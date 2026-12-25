@@ -70,23 +70,30 @@ Six published in [Rust Anything](https://github.com/erkamyaman/rust-anything) on
 | Project | Fix |
 |---|---|
 | [Hyperswitch](https://github.com/juspay/hyperswitch) | [Stripe: send an Idempotency-Key on every state-changing request (#15580)](https://github.com/juspay/hyperswitch/pull/15580) |
+| [tokei](https://github.com/XAMPPRocky/tokei) | [Report an `--input` that cannot be read instead of panicking (#1413)](https://github.com/XAMPPRocky/tokei/pull/1413) |
+| [tokei](https://github.com/XAMPPRocky/tokei) | [Return an empty slice when trimming leaves an inverted range (#1414)](https://github.com/XAMPPRocky/tokei/pull/1414) |
+| [git-cliff](https://github.com/orhun/git-cliff) | [Do not panic on a commit id shorter than 7 bytes (#1703)](https://github.com/orhun/git-cliff/pull/1703) |
+| [dateutil](https://github.com/dateutil/dateutil) | [Reject ISO week 53 in years that have only 52 weeks (#1702)](https://github.com/dateutil/dateutil/pull/1702) |
 | [Hyperswitch Prism](https://github.com/juspay/hyperswitch-prism) | [PhonePe: verify the callback checksum over the response and salt key (#3028)](https://github.com/juspay/hyperswitch-prism/pull/3028) |
 | [Drunix](https://github.com/npci/drunix) | [Commit each block in one SQL transaction; batch multi-key reads (#23)](https://github.com/npci/drunix/pull/23) |
 | [Drunix](https://github.com/npci/drunix) | [Run the state database tests against PostgreSQL in CI (#24)](https://github.com/npci/drunix/pull/24) |
 | [Drunix](https://github.com/npci/drunix) | [Return whole ranges and query results, and honour bookmarks (#26)](https://github.com/npci/drunix/pull/26) |
-| [dateutil](https://github.com/dateutil/dateutil) | [Reject ISO week 53 in years that have only 52 weeks (#1702)](https://github.com/dateutil/dateutil/pull/1702) |
-| [tokei](https://github.com/XAMPPRocky/tokei) | [Report an `--input` that cannot be read instead of panicking (#1413)](https://github.com/XAMPPRocky/tokei/pull/1413) |
-| [tokei](https://github.com/XAMPPRocky/tokei) | [Return an empty slice when trimming leaves an inverted range (#1414)](https://github.com/XAMPPRocky/tokei/pull/1414) |
-| [git-cliff](https://github.com/orhun/git-cliff) | [Do not panic on a commit id shorter than 7 bytes (#1703)](https://github.com/orhun/git-cliff/pull/1703) |
+
+**Merged**, biggest project first
+
+| Project | GitHub stars | Fixes merged |
+|---|---|---|
+| [curl](https://github.com/curl/curl/commit/52adc96754) | 43.8k | 1 |
+| [Rust Anything](https://github.com/erkamyaman/rust-anything/pulls?q=is%3Apr+is%3Amerged+author%3Abhesaniaaarish) | 18.2k | 28 |
+| [Apache Groovy](https://github.com/apache/groovy/commit/1abe7f8d8e) | 5.5k | 1 |
+| [Apache POI](https://github.com/apache/poi/commits?author=bhesaniaaarish) | 2.2k | 2 |
+| [Awesome AI Plugins](https://github.com/hashgraph-online/awesome-ai-plugins/pull/1700) | 1.3k | 1 |
 
 <details><summary><b>Merged fixes, one by one</b></summary>
 
 | Project | Fix |
 |---|---|
-| [Apache Groovy](https://github.com/apache/groovy) | [Write the correct UTF-16 byte order mark when writing through a Writer (#3482)](https://github.com/apache/groovy/commit/1abe7f8d8e) |
-| [Apache POI](https://github.com/apache/poi) | [`IntList.addAll` returns false for an empty argument (#1738)](https://github.com/apache/poi/pull/1738) |
-| [Apache POI](https://github.com/apache/poi) | [`IntList.removeAll` removes every occurrence, not only the first (#1737)](https://github.com/apache/poi/pull/1737) |
-| [Awesome AI Plugins](https://github.com/hashgraph-online/awesome-ai-plugins) | [Opaline listed in the Agent Skills catalog (#1700)](https://github.com/hashgraph-online/awesome-ai-plugins/pull/1700) |
+| [curl](https://github.com/curl/curl) | [Report the total size when response headers are too large (#24653)](https://github.com/curl/curl/commit/52adc96754) |
 | [rust-anything](https://github.com/erkamyaman/rust-anything) | [Leave out on macOS two tests that need a file name that is not UTF-8 (#2850)](https://github.com/erkamyaman/rust-anything/pull/2850) |
 | [rust-anything](https://github.com/erkamyaman/rust-anything) | [Keep the handoff tests from failing every Tuesday (#2849)](https://github.com/erkamyaman/rust-anything/pull/2849) |
 | [rust-anything](https://github.com/erkamyaman/rust-anything) | [Bridge Java `BigDecimal` methods as String seams (#1677)](https://github.com/erkamyaman/rust-anything/pull/1677) |
@@ -111,6 +118,10 @@ Six published in [Rust Anything](https://github.com/erkamyaman/rust-anything) on
 | [rust-anything](https://github.com/erkamyaman/rust-anything) | [Export a C function named `self` under a Rust name that compiles (#2834)](https://github.com/erkamyaman/rust-anything/pull/2834) |
 | [rust-anything](https://github.com/erkamyaman/rust-anything) | [Count a recording name split over string literals as a read of the recording (#2835)](https://github.com/erkamyaman/rust-anything/pull/2835) |
 | [rust-anything](https://github.com/erkamyaman/rust-anything) | [Give each held-out test's bridged crate its own package name (#2840)](https://github.com/erkamyaman/rust-anything/pull/2840) |
+| [Apache Groovy](https://github.com/apache/groovy) | [Write the correct UTF-16 byte order mark when writing through a Writer (#3482)](https://github.com/apache/groovy/commit/1abe7f8d8e) |
+| [Apache POI](https://github.com/apache/poi) | [`IntList.addAll` returns false for an empty argument (#1738)](https://github.com/apache/poi/pull/1738) |
+| [Apache POI](https://github.com/apache/poi) | [`IntList.removeAll` removes every occurrence, not only the first (#1737)](https://github.com/apache/poi/pull/1737) |
+| [Awesome AI Plugins](https://github.com/hashgraph-online/awesome-ai-plugins) | [Opaline listed in the Agent Skills catalog (#1700)](https://github.com/hashgraph-online/awesome-ai-plugins/pull/1700) |
 
 And four more in [rust-anything](https://github.com/erkamyaman/rust-anything/pulls?q=is%3Apr+is%3Amerged+author%3Abhesaniaaarish).
 
