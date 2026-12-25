@@ -65,20 +65,6 @@ Six published in [Rust Anything](https://github.com/erkamyaman/rust-anything) on
 
 [![Rust Anything: Core contributor](https://raw.githubusercontent.com/erkamyaman/rust-anything/contributors/bhesaniaaarish/badge.svg)](https://github.com/erkamyaman/rust-anything/commits?author=bhesaniaaarish)
 
-**In review**
-
-| Project | Fix |
-|---|---|
-| [Hyperswitch](https://github.com/juspay/hyperswitch) | [Stripe: send an Idempotency-Key on every state-changing request (#15580)](https://github.com/juspay/hyperswitch/pull/15580) |
-| [tokei](https://github.com/XAMPPRocky/tokei) | [Report an `--input` that cannot be read instead of panicking (#1413)](https://github.com/XAMPPRocky/tokei/pull/1413) |
-| [tokei](https://github.com/XAMPPRocky/tokei) | [Return an empty slice when trimming leaves an inverted range (#1414)](https://github.com/XAMPPRocky/tokei/pull/1414) |
-| [git-cliff](https://github.com/orhun/git-cliff) | [Do not panic on a commit id shorter than 7 bytes (#1703)](https://github.com/orhun/git-cliff/pull/1703) |
-| [dateutil](https://github.com/dateutil/dateutil) | [Reject ISO week 53 in years that have only 52 weeks (#1702)](https://github.com/dateutil/dateutil/pull/1702) |
-| [Hyperswitch Prism](https://github.com/juspay/hyperswitch-prism) | [PhonePe: verify the callback checksum over the response and salt key (#3028)](https://github.com/juspay/hyperswitch-prism/pull/3028) |
-| [Drunix](https://github.com/npci/drunix) | [Commit each block in one SQL transaction; batch multi-key reads (#23)](https://github.com/npci/drunix/pull/23) |
-| [Drunix](https://github.com/npci/drunix) | [Run the state database tests against PostgreSQL in CI (#24)](https://github.com/npci/drunix/pull/24) |
-| [Drunix](https://github.com/npci/drunix) | [Return whole ranges and query results, and honour bookmarks (#26)](https://github.com/npci/drunix/pull/26) |
-
 **Merged**, biggest project first
 
 | Project | GitHub stars | Fixes merged |
@@ -89,11 +75,76 @@ Six published in [Rust Anything](https://github.com/erkamyaman/rust-anything) on
 | [Apache POI](https://github.com/apache/poi/commits?author=bhesaniaaarish) | 2.2k | 2 |
 | [Awesome AI Plugins](https://github.com/hashgraph-online/awesome-ai-plugins/pull/1700) | 1.3k | 1 |
 
-<details><summary><b>Merged fixes, one by one</b></summary>
+**62 fixes in review.** Each list runs from the biggest project to the smallest.
+
+### curl
+
+| Project | Fix | Status |
+|---|---|---|
+| [curl](https://github.com/curl/curl) | [Report the total size when response headers are too large (#24653)](https://github.com/curl/curl/commit/52adc96754) | **Merged** |
+
+### Apache
+
+| Project | Fix | Status |
+|---|---|---|
+| [superset](https://github.com/apache/superset) | [Apply legacy d3-format shims in Excel export (#48509)](https://github.com/apache/superset/pull/48509) | In review |
+| [echarts](https://github.com/apache/echarts) | [Avoid NaN layout when there is only one axis (#22049)](https://github.com/apache/echarts/pull/22049) | In review |
+| [airflow](https://github.com/apache/airflow) | [Raise AirflowTimetableInvalid for an out-of-range schedule delta (#79713)](https://github.com/apache/airflow/pull/79713) | In review |
+| [airflow](https://github.com/apache/airflow) | [Fail Cloud Functions source upload when the signed URL rejects it (#79712)](https://github.com/apache/airflow/pull/79712) | In review |
+| [flink](https://github.com/apache/flink) | [Do not assert on sub-millisecond digits in the compact timestamp coder (#30443)](https://github.com/apache/flink/pull/30443) | In review |
+| [flink](https://github.com/apache/flink) | [Restore the decimal context when the decimal coder fails (#30442)](https://github.com/apache/flink/pull/30442) | In review |
+| [flink](https://github.com/apache/flink) | [Fix encoding of null LocalDate, LocalTime and LocalDateTime values (#30441)](https://github.com/apache/flink/pull/30441) | In review |
+| [rocketmq](https://github.com/apache/rocketmq) | [Fix NPE in BatchConsumeQueue lookup when the last file is empty (#11763)](https://github.com/apache/rocketmq/pull/11763) | In review |
+| [rocketmq](https://github.com/apache/rocketmq) | [Reject oversized properties in MessageDecoder.encodeMessage (#11762)](https://github.com/apache/rocketmq/pull/11762) | In review |
+| [shardingsphere](https://github.com/apache/shardingsphere) | [Fix MySQLTextResultSetRowPacket decoding the NULL marker as an empty string (#40659)](https://github.com/apache/shardingsphere/pull/40659) | In review |
+| [answer](https://github.com/apache/answer) | [Only skip verification when the SKIP_* variable is true (#1716)](https://github.com/apache/answer/pull/1716) | In review |
+| [answer](https://github.com/apache/answer) | [Add a timeout to the AI model list request and report parse errors (#1714)](https://github.com/apache/answer/pull/1714) | In review |
+| [dolphinscheduler](https://github.com/apache/dolphinscheduler) | [Skip HTTP parameters without a type in HttpTask (#19002)](https://github.com/apache/dolphinscheduler/pull/19002) | In review |
+| [dolphinscheduler](https://github.com/apache/dolphinscheduler) | [Handle null request headers in OkHttpUtils (#19001)](https://github.com/apache/dolphinscheduler/pull/19001) | In review |
+| [zookeeper](https://github.com/apache/zookeeper) | [ResponseCache holds one entry fewer than the configured size (#2549)](https://github.com/apache/zookeeper/pull/2549) | In review |
+| [zookeeper](https://github.com/apache/zookeeper) | [SyncRequestProcessor fails with ArithmeticException when snapSizeLimitInKb is 0 (#2548)](https://github.com/apache/zookeeper/pull/2548) | In review |
+| [seatunnel](https://github.com/apache/seatunnel) | [Bind database and table names in MySQL and StarRocks metadata queries (#14260)](https://github.com/apache/seatunnel/pull/14260) | In review |
+| [jmeter](https://github.com/apache/jmeter) | [Fix off-by-one in normalizeEnumProperty for an enum index equal to the number of values (#6966)](https://github.com/apache/jmeter/pull/6966) | In review |
+| [iceberg](https://github.com/apache/iceberg) | [Fix object storage path context for data paths that share the table location prefix (#19691)](https://github.com/apache/iceberg/pull/19691) | In review |
+| [beam](https://github.com/apache/beam) | [Validate LocalFileSystem copy and rename list lengths without assert (#42490)](https://github.com/apache/beam/pull/42490) | In review |
+| [iotdb](https://github.com/apache/iotdb) | [Evaluate the time filter at the row timestamp for devices with TTL (#19777)](https://github.com/apache/iotdb/pull/19777) | In review |
+| [groovy](https://github.com/apache/groovy) | [Write the correct UTF-16 byte order mark when writing through a Writer (#3482)](https://github.com/apache/groovy/commit/1abe7f8d8e) | **Merged** |
+| [dubbo-go](https://github.com/apache/dubbo-go) | [Return an error for unexpected request field types (#4032)](https://github.com/apache/dubbo-go/pull/4032) | In review |
+| [dubbo-go](https://github.com/apache/dubbo-go) | [Return read errors from file config center GetConfigKeysByGroup (#4030)](https://github.com/apache/dubbo-go/pull/4030) | In review |
+| [tika](https://github.com/apache/tika) | [Return 0 for a zero-length read at end of StreamCache stream (#3793)](https://github.com/apache/tika/pull/3793) | In review |
+| [logging-log4j2](https://github.com/apache/logging-log4j2) | [Do not send header-only datagrams from DatagramOutputStream (#4603)](https://github.com/apache/logging-log4j2/pull/4603) | In review |
+| [logging-log4j2](https://github.com/apache/logging-log4j2) | [Close the DatagramOutputStream socket when flush fails (#4602)](https://github.com/apache/logging-log4j2/pull/4602) | In review |
+| [hugegraph](https://github.com/apache/hugegraph) | [Skip absent keys in BatchGetIterator (#3579)](https://github.com/apache/hugegraph/pull/3579) | In review |
+| [cloudstack](https://github.com/apache/cloudstack) | [Return a parameter error from disableStaticNat when the IP address is not found (#15135)](https://github.com/apache/cloudstack/pull/15135) | In review |
+| [cloudstack](https://github.com/apache/cloudstack) | [Fix NetUtils.isSameIpRange ignoring the second CIDR's address (#15134)](https://github.com/apache/cloudstack/pull/15134) | In review |
+| [kyuubi](https://github.com/apache/kyuubi) | [Delay retries of a failed kinit in KinitAuxiliaryService (#7932)](https://github.com/apache/kyuubi/pull/7932) | In review |
+| [poi](https://github.com/apache/poi) | [`IntList.addAll` returns false for an empty argument (#1738)](https://github.com/apache/poi/pull/1738) | **Merged** |
+| [poi](https://github.com/apache/poi) | [`IntList.removeAll` removes every occurrence, not only the first (#1737)](https://github.com/apache/poi/pull/1737) | **Merged** |
+| [openmeetings](https://github.com/apache/openmeetings) | [Limit the expanded size of each backup archive entry (#371)](https://github.com/apache/openmeetings/pull/371) | In review |
+| [openmeetings](https://github.com/apache/openmeetings) | [Room file upload of only empty files fails with ArithmeticException (#370)](https://github.com/apache/openmeetings/pull/370) | In review |
+| [openmeetings](https://github.com/apache/openmeetings) | [ProcessHelper can return truncated process output (#369)](https://github.com/apache/openmeetings/pull/369) | In review |
+| [commons-compress](https://github.com/apache/commons-compress) | [Write the ar global header for an archive without entries (#900)](https://github.com/apache/commons-compress/pull/900) | In review |
+| [commons-compress](https://github.com/apache/commons-compress) | [Fix BlockLZ4CompressorOutputStream closed without writing data (#899)](https://github.com/apache/commons-compress/pull/899) | In review |
+| [commons-text](https://github.com/apache/commons-text) | [Fix indexOf of an empty string at or past the end of the builder (#813)](https://github.com/apache/commons-text/pull/813) | In review |
+| [knox](https://github.com/apache/knox) | [Do not derive the default dispatch whitelist from a domain with unexpected characters (#1576)](https://github.com/apache/knox/pull/1576) | In review |
+| [knox](https://github.com/apache/knox) | [Trim entries in IpAddressValidator (#1575)](https://github.com/apache/knox/pull/1575) | In review |
+| [knox](https://github.com/apache/knox) | [Initialize the dispatch allow-list once (#1574)](https://github.com/apache/knox/pull/1574) | In review |
+| [knox](https://github.com/apache/knox) | [PathAclParser throws InvalidACLException for a path ACL without a separator (#1573)](https://github.com/apache/knox/pull/1573) | In review |
+
+### Rust
+
+| Project | Fix | Status |
+|---|---|---|
+| [hyperswitch](https://github.com/juspay/hyperswitch) | [Stripe: send an Idempotency-Key on state-changing requests (#15580)](https://github.com/juspay/hyperswitch/pull/15580) | In review |
+| [tokei](https://github.com/XAMPPRocky/tokei) | [Return an empty slice when trimming leaves an inverted range (#1414)](https://github.com/XAMPPRocky/tokei/pull/1414) | In review |
+| [tokei](https://github.com/XAMPPRocky/tokei) | [Report an --input that cannot be read instead of panicking (#1413)](https://github.com/XAMPPRocky/tokei/pull/1413) | In review |
+| [git-cliff](https://github.com/orhun/git-cliff) | [Don't panic on a commit id shorter than 7 bytes (#1703)](https://github.com/orhun/git-cliff/pull/1703) | In review |
+| [hyperswitch-prism](https://github.com/juspay/hyperswitch-prism) | [PhonePe: verify callback checksum over response and salt key (#3028)](https://github.com/juspay/hyperswitch-prism/pull/3028) | In review |
+
+<details><summary><b>Rust Anything: all 28 merged fixes</b></summary>
 
 | Project | Fix |
 |---|---|
-| [curl](https://github.com/curl/curl) | [Report the total size when response headers are too large (#24653)](https://github.com/curl/curl/commit/52adc96754) |
 | [rust-anything](https://github.com/erkamyaman/rust-anything) | [Leave out on macOS two tests that need a file name that is not UTF-8 (#2850)](https://github.com/erkamyaman/rust-anything/pull/2850) |
 | [rust-anything](https://github.com/erkamyaman/rust-anything) | [Keep the handoff tests from failing every Tuesday (#2849)](https://github.com/erkamyaman/rust-anything/pull/2849) |
 | [rust-anything](https://github.com/erkamyaman/rust-anything) | [Bridge Java `BigDecimal` methods as String seams (#1677)](https://github.com/erkamyaman/rust-anything/pull/1677) |
@@ -118,14 +169,41 @@ Six published in [Rust Anything](https://github.com/erkamyaman/rust-anything) on
 | [rust-anything](https://github.com/erkamyaman/rust-anything) | [Export a C function named `self` under a Rust name that compiles (#2834)](https://github.com/erkamyaman/rust-anything/pull/2834) |
 | [rust-anything](https://github.com/erkamyaman/rust-anything) | [Count a recording name split over string literals as a read of the recording (#2835)](https://github.com/erkamyaman/rust-anything/pull/2835) |
 | [rust-anything](https://github.com/erkamyaman/rust-anything) | [Give each held-out test's bridged crate its own package name (#2840)](https://github.com/erkamyaman/rust-anything/pull/2840) |
-| [Apache Groovy](https://github.com/apache/groovy) | [Write the correct UTF-16 byte order mark when writing through a Writer (#3482)](https://github.com/apache/groovy/commit/1abe7f8d8e) |
-| [Apache POI](https://github.com/apache/poi) | [`IntList.addAll` returns false for an empty argument (#1738)](https://github.com/apache/poi/pull/1738) |
-| [Apache POI](https://github.com/apache/poi) | [`IntList.removeAll` removes every occurrence, not only the first (#1737)](https://github.com/apache/poi/pull/1737) |
-| [Awesome AI Plugins](https://github.com/hashgraph-online/awesome-ai-plugins) | [Opaline listed in the Agent Skills catalog (#1700)](https://github.com/hashgraph-online/awesome-ai-plugins/pull/1700) |
-
-And four more in [rust-anything](https://github.com/erkamyaman/rust-anything/pulls?q=is%3Apr+is%3Amerged+author%3Abhesaniaaarish).
+| [rust-anything](https://github.com/erkamyaman/rust-anything) | [Keep a C function with hidden visibility in C, and do not record a failed lookup (#2856)](https://github.com/erkamyaman/rust-anything/pull/2856) |
+| [rust-anything](https://github.com/erkamyaman/rust-anything) | [Bridge a Go function whose name is not ASCII, and keep such a C function in C (#2855)](https://github.com/erkamyaman/rust-anything/pull/2855) |
+| [rust-anything](https://github.com/erkamyaman/rust-anything) | [Keep a function whose parameters become one Rust name in the original (#2854)](https://github.com/erkamyaman/rust-anything/pull/2854) |
+| [rust-anything](https://github.com/erkamyaman/rust-anything) | [Update mysql2 and the demos' serde_json past their advisories (#2851)](https://github.com/erkamyaman/rust-anything/pull/2851) |
 
 </details>
+
+### Awesome lists
+
+| Project | Fix | Status |
+|---|---|---|
+| [awesome-cryptography](https://github.com/sobolevn/awesome-cryptography) | [Add Abri to the Rust section (#343)](https://github.com/sobolevn/awesome-cryptography/pull/343) | In review |
+| [awesome-quantum-software](https://github.com/qosf/awesome-quantum-software) | [Add Abri to quantum and post-quantum cryptography (Rust) (#220)](https://github.com/qosf/awesome-quantum-software/pull/220) | In review |
+| [awesome-ai-plugins](https://github.com/hashgraph-online/awesome-ai-plugins) | [Opaline listed in the Agent Skills catalog (#1700)](https://github.com/hashgraph-online/awesome-ai-plugins/pull/1700) | **Merged** |
+| [awesome-cryptography-rust](https://github.com/rust-cc/awesome-cryptography-rust) | [Add abri to Collection library (#30)](https://github.com/rust-cc/awesome-cryptography-rust/pull/30) | In review |
+
+### More in review
+
+| Project | Fix | Status |
+|---|---|---|
+| [terraform](https://github.com/hashicorp/terraform) | [Do not panic on an undecodable resource index (#39652)](https://github.com/hashicorp/terraform/pull/39652) | In review |
+| [vim](https://github.com/vim/vim) | [Crash when reading an undo file with a huge ue_size (#22401)](https://github.com/vim/vim/pull/22401) | In review |
+| [systemd](https://github.com/systemd/systemd) | [Fix range check overflow in parse_size() with a fraction (#45601)](https://github.com/systemd/systemd/pull/45601) | In review |
+| [fabric](https://github.com/hyperledger/fabric) | [Close state DB iterator when priming the combined iterator fails (#5730)](https://github.com/hyperledger/fabric/pull/5730) | In review |
+| [fabric](https://github.com/hyperledger/fabric) | [Wait for cache update when recording the CouchDB savepoint fails (#5729)](https://github.com/hyperledger/fabric/pull/5729) | In review |
+| [MariaDB](https://github.com/MariaDB/server) | [Read only the option value in get_value() (#6592)](https://github.com/MariaDB/server/pull/6592) | In review |
+| [Python-Markdown](https://github.com/Python-Markdown/markdown) | [Stop md_in_html recursion near the recursion limit (#1758)](https://github.com/Python-Markdown/markdown/pull/1758) | In review |
+| [pyyaml](https://github.com/yaml/pyyaml) | [Raise ConstructorError for a non-scalar merge key (#1069)](https://github.com/yaml/pyyaml/pull/1069) | In review |
+| [dateutil](https://github.com/dateutil/dateutil) | [Reject ISO week 53 in years that have only 52 weeks (#1702)](https://github.com/dateutil/dateutil/pull/1702) | In review |
+| [fabric-gateway](https://github.com/hyperledger/fabric-gateway) | [Close file when NewFileCheckpointer fails (#1443)](https://github.com/hyperledger/fabric-gateway/pull/1443) | In review |
+| [fabric-gateway](https://github.com/hyperledger/fabric-gateway) | [Finish deliver stream when sending the request fails (#1442)](https://github.com/hyperledger/fabric-gateway/pull/1442) | In review |
+| [drunix](https://github.com/npci/drunix) | [Return whole ranges and query results, honour bookmarks (#26)](https://github.com/npci/drunix/pull/26) | In review |
+| [drunix](https://github.com/npci/drunix) | [Run the statesqldb tests against PostgreSQL (#24)](https://github.com/npci/drunix/pull/24) | In review |
+| [drunix](https://github.com/npci/drunix) | [Commit each block in one SQL transaction; batch multi-key reads (#23)](https://github.com/npci/drunix/pull/23) | In review |
+
 
 ## Work with me
 
