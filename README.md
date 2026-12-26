@@ -57,9 +57,20 @@ Six published in [Rust Anything](https://github.com/erkamyaman/rust-anything) on
 | **Low** | [MCP server lets an agent allow a large float tolerance without asking](https://github.com/erkamyaman/rust-anything/security/advisories/GHSA-2q89-f3xh-xgr8) |
 | **Low** | [Crafted recording files can crash Rust Anything](https://github.com/erkamyaman/rust-anything/security/advisories/GHSA-73fj-w8g5-677c) |
 
+## Landed by maintainers with credit to me
+
+Commits written or applied by a project maintainer that name me.
+
+| Project | Commit | Credit |
+|---|---|---|
+| curl | [Report the total size when response headers are too large](https://github.com/curl/curl/commit/52adc96754) | Applied by the maintainer, authored by me |
+| Apache Groovy | [Write U+FEFF as the UTF-16 BOM when writing through a Writer](https://github.com/apache/groovy/commit/1abe7f8d8e) | Applied by the maintainer, authored by me |
+| Rust Anything | [Accept chunked trailers that are not UTF-8](https://github.com/erkamyaman/rust-anything/commit/64b5aa6f9a) | Co-author |
+| Rust Anything | [Security: keep a crafted repository inside the project folder](https://github.com/erkamyaman/rust-anything/commit/c3276c2cb4) | Named as reporter |
+
 ## Open source
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/work-dark.jpg"><img src="assets/work-light.jpg" alt="32 pull requests merged, a Core contributor badge, seven fixes in review, and the five steps of how I work" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/work-dark.jpg"><img src="assets/work-light.jpg" alt="34 pull requests merged, a Core contributor badge, seven fixes in review, and the five steps of how I work" width="100%"></picture>
 
 <a href="https://github.com/erkamyaman/rust-anything/pulls?q=is%3Apr+is%3Amerged+author%3Abhesaniaaarish"><img src="assets/rust-anything-core.jpg" alt="Aarish Bhesania, Core contributor to Rust Anything: 28 pull requests merged, number 17 of 145 contributors, on 23 December 2026" width="100%"></a>
 
@@ -74,8 +85,9 @@ Six published in [Rust Anything](https://github.com/erkamyaman/rust-anything) on
 | [Apache Groovy](https://github.com/apache/groovy/commit/1abe7f8d8e) | 5.5k | 1 |
 | [Apache POI](https://github.com/apache/poi/commits?author=bhesaniaaarish) | 2.2k | 2 |
 | [Awesome AI Plugins](https://github.com/hashgraph-online/awesome-ai-plugins/pull/1700) | 1.3k | 1 |
+| [Apache OpenMeetings](https://github.com/apache/openmeetings/pull/370) | 694 | 1 |
 
-**62 fixes in review.** Each list runs from the biggest project to the smallest.
+**61 fixes in review.** Each list runs from the biggest project to the smallest.
 
 ### curl
 
@@ -121,7 +133,7 @@ Six published in [Rust Anything](https://github.com/erkamyaman/rust-anything) on
 | [poi](https://github.com/apache/poi) | [`IntList.addAll` returns false for an empty argument (#1738)](https://github.com/apache/poi/pull/1738) | **Merged** |
 | [poi](https://github.com/apache/poi) | [`IntList.removeAll` removes every occurrence, not only the first (#1737)](https://github.com/apache/poi/pull/1737) | **Merged** |
 | [openmeetings](https://github.com/apache/openmeetings) | [Limit the expanded size of each backup archive entry (#371)](https://github.com/apache/openmeetings/pull/371) | In review |
-| [openmeetings](https://github.com/apache/openmeetings) | [Room file upload of only empty files fails with ArithmeticException (#370)](https://github.com/apache/openmeetings/pull/370) | In review |
+| [openmeetings](https://github.com/apache/openmeetings) | [Room file upload of only empty files fails with ArithmeticException (#370)](https://github.com/apache/openmeetings/pull/370) | **Merged** |
 | [openmeetings](https://github.com/apache/openmeetings) | [ProcessHelper can return truncated process output (#369)](https://github.com/apache/openmeetings/pull/369) | In review |
 | [commons-compress](https://github.com/apache/commons-compress) | [Write the ar global header for an archive without entries (#900)](https://github.com/apache/commons-compress/pull/900) | In review |
 | [commons-compress](https://github.com/apache/commons-compress) | [Fix BlockLZ4CompressorOutputStream closed without writing data (#899)](https://github.com/apache/commons-compress/pull/899) | In review |
