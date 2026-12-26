@@ -107,25 +107,37 @@
      "at": [
       0,
       0,
-      3.4,
+      2.45,
       2.0
      ],
      "kind": "number",
-     "name": "Merged",
+     "name": "Landed",
      "value": "34",
-     "sub": "28 Rust Anything, 2 POI, 1 each curl, Groovy, OpenMeetings, AI Plugins"
+     "sub": "curl, Apache, Rust Anything and more"
     },
     {
      "at": [
-      3.4,
+      2.45,
       0,
-      3.9,
+      2.45,
       2.0
      ],
      "kind": "number",
-     "name": "Badge earned",
-     "value": "Core",
-     "sub": "Core contributor, Rust Anything"
+     "name": "In review",
+     "value": "61",
+     "sub": "Apache, Vim, Terraform, systemd"
+    },
+    {
+     "at": [
+      4.9,
+      0,
+      2.4,
+      2.0
+     ],
+     "kind": "number",
+     "name": "Advisories",
+     "value": "6",
+     "sub": "Credited to me"
     },
     {
      "at": [
@@ -135,42 +147,42 @@
       4.0
      ],
      "kind": "items",
-     "name": "In review now",
+     "name": "curl and Groovy have landed, the rest are in review",
      "items": [
       [
-       "Stripe retries without double charges",
-       "Hyperswitch",
-       "credit-card"
+       "Oversized headers reported in full",
+       "curl",
+       "check"
       ],
       [
-       "Callback signatures checked for real",
-       "Hyperswitch Prism",
-       "shield-check"
+       "The right byte order mark in UTF-16",
+       "Apache Groovy",
+       "check"
       ],
       [
-       "Each block in one database transaction",
-       "Drunix",
-       "database"
-      ],
-      [
-       "Whole ranges and working bookmarks",
-       "Drunix",
+       "Excel exports that match the chart",
+       "Apache Superset",
        "table"
       ],
       [
-       "ISO weeks that do not exist",
-       "dateutil",
+       "A clear error for a bad schedule",
+       "Apache Airflow",
        "clock"
       ],
       [
-       "No crash on a missing file",
-       "tokei",
-       "file-text"
+       "No panic on an unreadable index",
+       "Terraform",
+       "code"
       ],
       [
-       "No crash on a short commit id",
-       "git-cliff",
-       "git-branch"
+       "No crash on a damaged undo file",
+       "Vim",
+       "terminal-window"
+      ],
+      [
+       "Size limits that cannot overflow",
+       "systemd",
+       "hard-drives"
       ]
      ]
     },

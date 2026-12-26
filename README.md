@@ -7,6 +7,29 @@
 
 I make skills and harnesses that let AI agents do real work: design it, secure it, test it and prove it. Everything here is open source and free to use.
 
+## Open source: curl, Apache and more
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/work-dark.jpg"><img src="assets/work-light.jpg" alt="34 fixes landed, 61 in review and 6 security advisories credited to me. Fixes in curl and Apache Groovy have landed; Apache Superset, Apache Airflow, Terraform, Vim and systemd are in review" width="100%"></picture>
+
+| Landed | In review | Closed without landing | Security advisories credited to me |
+|:---:|:---:|:---:|:---:|
+| **34** | **61** | **9** | **6** |
+
+104 pull requests to 50 projects that are not mine, counted on 26 December 2026. Of the 34 that landed, 32 were merged on GitHub, and 2 (curl and Apache Groovy) were committed by the maintainer with me as the author.
+
+**Landed**
+
+| Project | GitHub stars | Fixes landed |
+|---|---|---|
+| [curl](https://github.com/curl/curl/commit/52adc96754) | 43.9k | 1 |
+| [Apache Groovy](https://github.com/apache/groovy/commit/1abe7f8d8e) | 5.5k | 1 |
+| [Apache POI](https://github.com/apache/poi/commits?author=bhesaniaaarish) | 2.3k | 2 |
+| [Apache OpenMeetings](https://github.com/apache/openmeetings/pull/370) | 694 | 1 |
+| [Rust Anything](https://github.com/erkamyaman/rust-anything/pulls?q=is%3Apr+is%3Amerged+author%3Abhesaniaaarish) | 18.4k | 28 |
+| [Awesome AI Plugins](https://github.com/hashgraph-online/awesome-ai-plugins/pull/1700) | 1.3k | 1 |
+
+**In review at** Apache Superset, Apache ECharts, Terraform, Apache Airflow, Hyperswitch, Vim, Apache Flink, Apache RocketMQ, Apache ShardingSphere, systemd, Hyperledger Fabric, MariaDB and 29 more. [See every pull request](#every-pull-request)
+
 ## Opaline: the design studio harness for AI agents
 
 <a href="https://github.com/bhesaniaaarish/opaline-design-harness"><img src="https://raw.githubusercontent.com/bhesaniaaarish/opaline-design-harness/main/docs/banner.jpg" alt="Opaline: an opal dragon looking down at the opal it guards. Say it. See it. Change it." width="100%"></a>
@@ -19,7 +42,7 @@ I make skills and harnesses that let AI agents do real work: design it, secure i
 <img src="https://img.shields.io/badge/licence-MIT-7BE3A9?style=for-the-badge&labelColor=0B1C44" alt="MIT licence">
 </p>
 
-Your AI writes the words. Opaline draws PowerPoint, Word, Excel, web and draw.io files that you can change by hand, and PDF, pictures and 3D files to send. Five review agents check the work before you call it final. **It drew the first picture on this page and the four below.**
+Your AI writes the words. Opaline draws PowerPoint, Word, Excel, web and draw.io files that you can change by hand, and PDF, pictures and 3D files to send. Five review agents check the work before you call it final. **It drew the first two pictures on this page and the four below.**
 
 <p align="center"><a href="https://github.com/bhesaniaaarish/opaline-design-harness/raw/main/download/Opaline-2-film.mp4"><img src="assets/opaline-film.gif" alt="The Opaline film in short: a flat AI slide with a typo, then Opaline, the whole system, a turbine turning, a box moved by hand, any colour" width="520"></a><br><a href="https://github.com/bhesaniaaarish/opaline-design-harness/raw/main/download/Opaline-2-film.mp4"><b>Watch the whole film</b></a>, 51 seconds, no sound</p>
 
@@ -85,28 +108,15 @@ Commits written or applied by a project maintainer that name me.
 | Rust Anything | [Accept chunked trailers that are not UTF-8](https://github.com/erkamyaman/rust-anything/commit/64b5aa6f9a) | Co-author |
 | Rust Anything | [Security: keep a crafted repository inside the project folder](https://github.com/erkamyaman/rust-anything/commit/c3276c2cb4) | Named as reporter |
 
-## Open source
-
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/work-dark.jpg"><img src="assets/work-light.jpg" alt="34 pull requests merged, a Core contributor badge, seven fixes in review, and the five steps of how I work" width="100%"></picture>
+## Every pull request
 
 <a href="https://github.com/erkamyaman/rust-anything/pulls?q=is%3Apr+is%3Amerged+author%3Abhesaniaaarish"><img src="assets/rust-anything-core.jpg" alt="Aarish Bhesania, Core contributor to Rust Anything: 28 pull requests merged, number 17 of 145 contributors, on 23 December 2026" width="100%"></a>
 
 [![Rust Anything: Core contributor](https://raw.githubusercontent.com/erkamyaman/rust-anything/contributors/bhesaniaaarish/badge.svg)](https://github.com/erkamyaman/rust-anything/commits?author=bhesaniaaarish)
 
-**Merged**, biggest project first
-
-| Project | GitHub stars | Fixes merged |
-|---|---|---|
-| [curl](https://github.com/curl/curl/commit/52adc96754) | 43.8k | 1 |
-| [Rust Anything](https://github.com/erkamyaman/rust-anything/pulls?q=is%3Apr+is%3Amerged+author%3Abhesaniaaarish) | 18.2k | 28 |
-| [Apache Groovy](https://github.com/apache/groovy/commit/1abe7f8d8e) | 5.5k | 1 |
-| [Apache POI](https://github.com/apache/poi/commits?author=bhesaniaaarish) | 2.2k | 2 |
-| [Awesome AI Plugins](https://github.com/hashgraph-online/awesome-ai-plugins/pull/1700) | 1.3k | 1 |
-| [Apache OpenMeetings](https://github.com/apache/openmeetings/pull/370) | 694 | 1 |
-
 <details><summary><b>Closed without merging: 11 pull requests</b></summary>
 
-Two landed as maintainer-applied commits credited to me and are counted in the merged table above: [curl #24653](https://github.com/curl/curl/pull/24653) and [Apache Groovy #3482](https://github.com/apache/groovy/pull/3482). The rest did not land:
+Two landed as maintainer-applied commits credited to me and are counted as landed above: [curl #24653](https://github.com/curl/curl/pull/24653) and [Apache Groovy #3482](https://github.com/apache/groovy/pull/3482). The rest did not land:
 
 | Project | Pull request | Closed |
 |---|---|---|
@@ -178,6 +188,25 @@ Two landed as maintainer-applied commits credited to me and are counted in the m
 | [knox](https://github.com/apache/knox) | [Initialize the dispatch allow-list once (#1574)](https://github.com/apache/knox/pull/1574) | In review |
 | [knox](https://github.com/apache/knox) | [PathAclParser throws InvalidACLException for a path ACL without a separator (#1573)](https://github.com/apache/knox/pull/1573) | In review |
 
+### Terraform, Vim, systemd and more
+
+| Project | Fix | Status |
+|---|---|---|
+| [terraform](https://github.com/hashicorp/terraform) | [Do not panic on an undecodable resource index (#39652)](https://github.com/hashicorp/terraform/pull/39652) | In review |
+| [vim](https://github.com/vim/vim) | [Crash when reading an undo file with a huge ue_size (#22401)](https://github.com/vim/vim/pull/22401) | In review |
+| [systemd](https://github.com/systemd/systemd) | [Fix range check overflow in parse_size() with a fraction (#45601)](https://github.com/systemd/systemd/pull/45601) | In review |
+| [fabric](https://github.com/hyperledger/fabric) | [Close state DB iterator when priming the combined iterator fails (#5730)](https://github.com/hyperledger/fabric/pull/5730) | In review |
+| [fabric](https://github.com/hyperledger/fabric) | [Wait for cache update when recording the CouchDB savepoint fails (#5729)](https://github.com/hyperledger/fabric/pull/5729) | In review |
+| [MariaDB](https://github.com/MariaDB/server) | [Read only the option value in get_value() (#6592)](https://github.com/MariaDB/server/pull/6592) | In review |
+| [Python-Markdown](https://github.com/Python-Markdown/markdown) | [Stop md_in_html recursion near the recursion limit (#1758)](https://github.com/Python-Markdown/markdown/pull/1758) | In review |
+| [pyyaml](https://github.com/yaml/pyyaml) | [Raise ConstructorError for a non-scalar merge key (#1069)](https://github.com/yaml/pyyaml/pull/1069) | In review |
+| [dateutil](https://github.com/dateutil/dateutil) | [Reject ISO week 53 in years that have only 52 weeks (#1702)](https://github.com/dateutil/dateutil/pull/1702) | In review |
+| [fabric-gateway](https://github.com/hyperledger/fabric-gateway) | [Close file when NewFileCheckpointer fails (#1443)](https://github.com/hyperledger/fabric-gateway/pull/1443) | In review |
+| [fabric-gateway](https://github.com/hyperledger/fabric-gateway) | [Finish deliver stream when sending the request fails (#1442)](https://github.com/hyperledger/fabric-gateway/pull/1442) | In review |
+| [drunix](https://github.com/npci/drunix) | [Return whole ranges and query results, honour bookmarks (#26)](https://github.com/npci/drunix/pull/26) | In review |
+| [drunix](https://github.com/npci/drunix) | [Run the statesqldb tests against PostgreSQL (#24)](https://github.com/npci/drunix/pull/24) | In review |
+| [drunix](https://github.com/npci/drunix) | [Commit each block in one SQL transaction; batch multi-key reads (#23)](https://github.com/npci/drunix/pull/23) | In review |
+
 ### Rust
 
 | Project | Fix | Status |
@@ -231,25 +260,6 @@ Two landed as maintainer-applied commits credited to me and are counted in the m
 | [awesome-quantum-software](https://github.com/qosf/awesome-quantum-software) | [Add Abri to quantum and post-quantum cryptography (Rust) (#220)](https://github.com/qosf/awesome-quantum-software/pull/220) | In review |
 | [awesome-ai-plugins](https://github.com/hashgraph-online/awesome-ai-plugins) | [Opaline listed in the Agent Skills catalog (#1700)](https://github.com/hashgraph-online/awesome-ai-plugins/pull/1700) | **Merged** |
 | [awesome-cryptography-rust](https://github.com/rust-cc/awesome-cryptography-rust) | [Add abri to Collection library (#30)](https://github.com/rust-cc/awesome-cryptography-rust/pull/30) | In review |
-
-### More in review
-
-| Project | Fix | Status |
-|---|---|---|
-| [terraform](https://github.com/hashicorp/terraform) | [Do not panic on an undecodable resource index (#39652)](https://github.com/hashicorp/terraform/pull/39652) | In review |
-| [vim](https://github.com/vim/vim) | [Crash when reading an undo file with a huge ue_size (#22401)](https://github.com/vim/vim/pull/22401) | In review |
-| [systemd](https://github.com/systemd/systemd) | [Fix range check overflow in parse_size() with a fraction (#45601)](https://github.com/systemd/systemd/pull/45601) | In review |
-| [fabric](https://github.com/hyperledger/fabric) | [Close state DB iterator when priming the combined iterator fails (#5730)](https://github.com/hyperledger/fabric/pull/5730) | In review |
-| [fabric](https://github.com/hyperledger/fabric) | [Wait for cache update when recording the CouchDB savepoint fails (#5729)](https://github.com/hyperledger/fabric/pull/5729) | In review |
-| [MariaDB](https://github.com/MariaDB/server) | [Read only the option value in get_value() (#6592)](https://github.com/MariaDB/server/pull/6592) | In review |
-| [Python-Markdown](https://github.com/Python-Markdown/markdown) | [Stop md_in_html recursion near the recursion limit (#1758)](https://github.com/Python-Markdown/markdown/pull/1758) | In review |
-| [pyyaml](https://github.com/yaml/pyyaml) | [Raise ConstructorError for a non-scalar merge key (#1069)](https://github.com/yaml/pyyaml/pull/1069) | In review |
-| [dateutil](https://github.com/dateutil/dateutil) | [Reject ISO week 53 in years that have only 52 weeks (#1702)](https://github.com/dateutil/dateutil/pull/1702) | In review |
-| [fabric-gateway](https://github.com/hyperledger/fabric-gateway) | [Close file when NewFileCheckpointer fails (#1443)](https://github.com/hyperledger/fabric-gateway/pull/1443) | In review |
-| [fabric-gateway](https://github.com/hyperledger/fabric-gateway) | [Finish deliver stream when sending the request fails (#1442)](https://github.com/hyperledger/fabric-gateway/pull/1442) | In review |
-| [drunix](https://github.com/npci/drunix) | [Return whole ranges and query results, honour bookmarks (#26)](https://github.com/npci/drunix/pull/26) | In review |
-| [drunix](https://github.com/npci/drunix) | [Run the statesqldb tests against PostgreSQL (#24)](https://github.com/npci/drunix/pull/24) | In review |
-| [drunix](https://github.com/npci/drunix) | [Commit each block in one SQL transaction; batch multi-key reads (#23)](https://github.com/npci/drunix/pull/23) | In review |
 
 
 ## Work with me
