@@ -40,9 +40,26 @@ Your AI writes the words. Opaline draws PowerPoint, Word, Excel, web and draw.io
 | | |
 |---|---|
 | <a href="https://github.com/bhesaniaaarish/dance-of-dragons"><img src="https://raw.githubusercontent.com/bhesaniaaarish/dance-of-dragons/main/assets/brand-v2/social.png" alt="Dance of Dragons: security assessment and fuzzing harnesses for AI agents"></a> | <a href="https://github.com/bhesaniaaarish/abri"><img src="https://raw.githubusercontent.com/bhesaniaaarish/abri/main/docs/brand/abri-social.png" alt="Abri: encryption that survives quantum and AI attacks"></a> |
-| **[Dance of Dragons](https://github.com/bhesaniaaarish/dance-of-dragons)** gives an AI agent two skills for security work you are allowed to do: an assessment that stays in scope and leaves evidence, and fuzzing for code you own. Defensive only. [White paper](https://github.com/bhesaniaaarish/dance-of-dragons/blob/main/docs/whitepaper.md) | **[Abri](https://github.com/bhesaniaaarish/abri)** keeps data secret when an algorithm falls. Each key is woven from several independent algorithms, and the system moves on by itself when one breaks. [Website](https://bhesaniaaarish.github.io/abri/) · [White paper](https://bhesaniaaarish.github.io/abri/whitepaper.html) |
+| **[Dance of Dragons](https://github.com/bhesaniaaarish/dance-of-dragons)** is a super-army security review harness for AI agents: evidence-grade assessment that stays in scope, sanitizer-instrumented fuzzing for code you own, a governed 208-tool layer, and an upstream-review pipeline. Defensive only, for work you are authorised to do. [White paper](https://github.com/bhesaniaaarish/dance-of-dragons/blob/main/docs/whitepaper.md) | **[Abri](https://github.com/bhesaniaaarish/abri)** keeps data secret when an algorithm falls. Each key is woven from several independent algorithms, and the system moves on by itself when one breaks. [Website](https://bhesaniaaarish.github.io/abri/) · [White paper](https://bhesaniaaarish.github.io/abri/whitepaper.html) |
 
 **[abri-payments-modular](https://github.com/bhesaniaaarish/abri-payments-modular)** takes Abri to payment messages: post-quantum protection between parties, on a FIPS 140-3 validated module. [White paper](https://bhesaniaaarish.github.io/abri/payments/)
+
+
+### Dance of Dragons: super-army edition
+
+**[Dance of Dragons](https://github.com/bhesaniaaarish/dance-of-dragons)** now runs as a full agent army for authorised security review of code you own or are permitted to test:
+
+- **39-class attack taxonomy matrix** with a completeness gate: no clean verdict until every cell is checked, rejected with reason, or marked not applicable
+- **Prediction intelligence engine**: files and entry points scored by churn, complexity, trust-boundary distance, reachability and sibling-of-known-fix signals, so the army hunts the likeliest weakness first and re-ranks as findings land
+- **Upstream-review role army**: Coordinator, Reviewers A to E (forward from input, backward from call sites, arithmetic, lifetime, checks and reachability), Historian for past-fix sibling hunts, Skeptic, Reproducer, Chair scoring rubric, Scribe append-only evidence ledger, Reporter
+- **208 governed tools** in the registry, 24 with bundled digest-verified source, mapped by weakness class with fallbacks; authorised pentest tool classes catalogued for local and lab use
+- **MCP server for any agent** (`mcp/server.py`, stdio): super-army plan, completeness gate, prediction queue, taxonomy, dracarys and forensic checklists, finding template; also loadable as agent skills, CLI, or plain prompt
+- **DRACARYS mode**: zero findings fires a second wave, all lenses reversed, deeper history, longer fuzzing, completeness statement required
+- **Noise forensics and forensic mode**: rejected leads and scanner output clustered and re-examined; timeline, chain of custody, diff and crash forensics, exposure windows
+- **All languages, all devices**: Go, Rust, C/C++, Java, Python, JS/TS, Solidity and more; server, mobile, embedded, browser/WASM, cloud, containers, CI/CD, AI/MCP surfaces
+- **Self-tests**: part 3: 278 passed, part 1 defense 36 and forge 27, part 2 toolchain 35
+
+Invoke it with "Dance of Dragons, find 0 day in <target>", "full army", "dracarys", or "forensic mode". Complete package with all parts, vendor, MCP server, docs and whitepaper is in the repo. [White paper](https://github.com/bhesaniaaarish/dance-of-dragons/blob/main/docs/whitepaper.md) · [Super-army protocol](https://github.com/bhesaniaaarish/dance-of-dragons/blob/main/docs/super-army.md) · [Install for any agent](https://github.com/bhesaniaaarish/dance-of-dragons/blob/main/docs/install-any-agent.md)
 
 ## Security advisories credited to me
 
