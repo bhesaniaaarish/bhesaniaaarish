@@ -87,6 +87,24 @@ Commits written or applied by a project maintainer that name me.
 | [Awesome AI Plugins](https://github.com/hashgraph-online/awesome-ai-plugins/pull/1700) | 1.3k | 1 |
 | [Apache OpenMeetings](https://github.com/apache/openmeetings/pull/370) | 694 | 1 |
 
+<details><summary><b>Closed without merging: 11 pull requests</b></summary>
+
+Two landed as maintainer-applied commits credited to me and are counted in the merged table above: [curl #24653](https://github.com/curl/curl/pull/24653) and [Apache Groovy #3482](https://github.com/apache/groovy/pull/3482). The rest did not land:
+
+| Project | Pull request | Closed |
+|---|---|---|
+| [OpenVPN](https://github.com/OpenVPN/openvpn) | [Convert the getservbyname() port to host byte order (#1211)](https://github.com/OpenVPN/openvpn/pull/1211) | 2026-12-24 |
+| [Apache NiFi](https://github.com/apache/nifi) | [Fix MergeContent failure with Keep Path when a FlowFile has no path attribute (#12083)](https://github.com/apache/nifi/pull/12083) | 2026-12-23 |
+| [Rust Anything](https://github.com/erkamyaman/rust-anything) | [Move the ts-ignore fixture's tests out of src (#2818)](https://github.com/erkamyaman/rust-anything/pull/2818) | 2026-12-21 |
+| [awesome-post-quantum](https://github.com/veorq/awesome-post-quantum) | [Add Abri to the Rust libraries (#129)](https://github.com/veorq/awesome-post-quantum/pull/129) | 2026-12-19 |
+| [rattler](https://github.com/conda/rattler) | [Ship the license file in every published crate (#3419)](https://github.com/conda/rattler/pull/3419) | 2026-12-19 |
+| [Rust Anything](https://github.com/erkamyaman/rust-anything) | [Keep a function in Go when its struct has a field JSON cannot carry (#2093)](https://github.com/erkamyaman/rust-anything/pull/2093) | 2026-12-10 |
+| [Rust Anything](https://github.com/erkamyaman/rust-anything) | [Say that a class mismatch is printed, not journaled (#2094)](https://github.com/erkamyaman/rust-anything/pull/2094) | 2026-12-10 |
+| [Rust Anything](https://github.com/erkamyaman/rust-anything) | [Check gate-settings.json budgets against classes too (#2095)](https://github.com/erkamyaman/rust-anything/pull/2095) | 2026-12-10 |
+| [Rust Anything](https://github.com/erkamyaman/rust-anything) | [Payment-switch playbook and a PII scanner for recordings (#1680)](https://github.com/erkamyaman/rust-anything/pull/1680) | 2026-12-05 |
+
+</details>
+
 **61 fixes in review.** Each list runs from the biggest project to the smallest.
 
 ### curl
